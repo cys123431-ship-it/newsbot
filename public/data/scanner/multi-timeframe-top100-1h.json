@@ -1,7 +1,7 @@
 {
   "page_key": "multi_timeframe",
   "page_label": "멀티 타임프레임",
-  "generated_at": "2026-12-23T17:56:58+00:00",
+  "generated_at": "2026-12-23T23:12:52+00:00",
   "data_source": "batch_fallback",
   "universe_key": "top100",
   "universe_label": "Top 100 Symbols",
@@ -9,8 +9,8 @@
   "timeframe_label": "1h",
   "coverage_note": "멀티 타임프레임 배치 집계 10/10개 심볼 기준",
   "counts": {
-    "bullish": 5,
-    "bearish": 5,
+    "bullish": 4,
+    "bearish": 6,
     "mixed": 0
   },
   "overview_featured_rows": [
@@ -18,10 +18,10 @@
       "symbol": "SOLUSDT",
       "last_price": 80.06,
       "change_24h": 3.6,
-      "agreement_score": 60,
+      "agreement_score": 100,
       "consensus_label": "상승 합의",
-      "long_weight": 80,
-      "short_weight": 20,
+      "long_weight": 100,
+      "short_weight": 0,
       "primary": {
         "symbol": "SOLUSDT",
         "timeframe": "1h",
@@ -34,1892 +34,21 @@
         "long_short_ratio": 1.01,
         "liquidation_pressure_usd": 97874.51,
         "scores": {
-          "moving_average": 54.0,
-          "oscillator": -41.2,
-          "technical": 21.8,
-          "trend": 61.5,
-          "trend_bias": 46.5,
-          "momentum": 32.1,
-          "momentum_bias": -32.1,
-          "volatility": 90.4,
-          "derivatives": 14.4,
-          "derivatives_bias": 9.9,
-          "opportunity": 69.5,
-          "setup_bias": 19.7
-        },
-        "labels": {
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "neutral"
-        },
-        "indicators": {
-          "ema20": 80.252,
-          "ema50": 79.904,
-          "ema200": 78.893,
-          "rsi14": 43.78,
-          "stoch_rsi": 0.0,
-          "macd_line": 0.16722,
-          "macd_signal": 0.19508,
-          "macd_histogram": -0.02786,
-          "bollinger_lower": 79.902,
-          "bollinger_mid": 80.269,
-          "bollinger_upper": 80.636,
-          "bb_width": 0.91,
-          "atr14": 0.45665,
-          "atr_pct": 0.57,
-          "adx14": 95.49,
-          "plus_di": 9.01,
-          "minus_di": 4.08,
-          "supertrend_value": 79.141,
-          "vwap": 78.737,
-          "close_vs_vwap_pct": 1.68,
-          "roc12": -0.19,
-          "ichimoku": {
-            "tenkan": 80.449,
-            "kijun": 80.164,
-            "span_a": 80.306,
-            "span_b": 79.963,
-            "bias": "neutral"
-          }
-        },
-        "pattern": {
-          "pattern": "Gartley",
-          "status": "touch",
-          "status_label": "Realtime Touch",
-          "score": 75.6,
-          "score_breakdown": {
-            "ratio_fit": 31.4,
-            "geometry": 18.3,
-            "reaction": 12.0,
-            "indicators": 14.5
-          },
-          "summary": "Gartley 패턴이 PRZ 구간에 진입했고 실시간 터치 상태로 분류되었습니다.",
-          "preview_image": "generated/scanner/scan-top100-1h/solusdt-gartley-touch.svg",
-          "detail_page": "crypto/setups/scan-top100-1h/solusdt-gartley-touch/",
-          "legacy_detail_page": "patterns/1h/solusdt-gartley-touch/",
-          "detail_data_path": "setups/scan-top100-1h/solusdt-gartley-touch.json",
-          "side": "bullish",
-          "side_label": "Bullish (매수)",
-          "prz": {
-            "lower": 79.9831,
-            "upper": 80.0527,
-            "center": 80.018,
-            "distance_pct": 0.052
-          },
-          "targets": {
-            "tp1": 80.2336,
-            "tp2": 80.3714
-          },
-          "stop": {
-            "value": 79.1411,
-            "label": "1.13 XA"
-          },
-          "points": {
-            "X": {
-              "price": 79.92,
-              "timestamp": "2026-04-04T07:45:00+00:00",
-              "index": 24
-            },
-            "A": {
-              "price": 80.54,
-              "timestamp": "2026-04-04T08:30:00+00:00",
-              "index": 38
-            },
-            "B": {
-              "price": 80.15,
-              "timestamp": "2026-04-04T08:55:00+00:00",
-              "index": 49
-            },
-            "C": {
-              "price": 80.42,
-              "timestamp": "2026-04-04T09:30:00+00:00",
-              "index": 63
-            },
-            "D": {
-              "price": 80.06,
-              "timestamp": "2026-04-04T10:30:00+00:00",
-              "index": 79
-            }
-          },
-          "ratios": {
-            "xab": 0.629,
-            "abc": 0.692,
-            "bcd": 1.333,
-            "xad": 0.774
-          },
-          "indicator_flags": [
-            {
-              "key": "rsi",
-              "label": "RSI",
-              "status": "pass",
-              "value": "41.5",
-              "note": "과매도/과매수 구간 접근"
-            },
-            {
-              "key": "macd",
-              "label": "MACD",
-              "status": "pass",
-              "value": "0.0038",
-              "note": "히스토그램 반전 확인"
-            },
-            {
-              "key": "bollinger",
-              "label": "Bollinger",
-              "status": "pass",
-              "value": "79.98 ~ 80.62",
-              "note": "밴드 극단값 근접"
-            },
-            {
-              "key": "vwap",
-              "label": "VWAP",
-              "status": "pass",
-              "value": "80.17",
-              "note": "VWAP 회복/이탈 흐름"
-            }
-          ]
-        },
-        "flags": [
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.7,
-          "weight": 15,
-          "pattern": "Gartley"
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매도",
-          "opportunity": 66.2,
-          "weight": 20,
-          "pattern": "Gartley"
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.5,
-          "weight": 30,
-          "pattern": "Gartley"
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 72.7,
-          "weight": 35,
-          "pattern": "Gartley"
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "5m",
-          "timeframe_label": "5m",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 69.7
-        },
-        {
-          "timeframe": "4h",
-          "timeframe_label": "4h",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 72.7
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "5m",
-        "timeframe_label": "5m",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 69.7
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "last_price": 3315.0,
-      "change_24h": -2.7,
-      "agreement_score": -30,
-      "consensus_label": "하락 합의",
-      "long_weight": 35,
-      "short_weight": 65,
-      "primary": {
-        "symbol": "ETHUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 3315.0,
-        "change_24h": -2.7,
-        "quote_volume": 4280000000.0,
-        "funding_rate": -0.0072,
-        "open_interest_usd": 1920000000.0,
-        "long_short_ratio": 0.955,
-        "liquidation_pressure_usd": 147744.0,
-        "scores": {
-          "moving_average": -54.0,
-          "oscillator": 45.1,
-          "technical": -19.8,
-          "trend": 62.0,
-          "trend_bias": -47.2,
-          "momentum": 36.4,
-          "momentum_bias": 36.4,
-          "volatility": 90.1,
-          "derivatives": 28.1,
-          "derivatives_bias": 18.8,
-          "opportunity": 39.4,
-          "setup_bias": -18.1
-        },
-        "labels": {
-          "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "neutral"
-        },
-        "indicators": {
-          "ema20": 3311.14,
-          "ema50": 3318.66,
-          "ema200": 3354.21,
-          "rsi14": 59.88,
-          "stoch_rsi": 100.0,
-          "macd_line": -2.09923,
-          "macd_signal": -2.67713,
-          "macd_histogram": 0.5779,
-          "bollinger_lower": 3306.59,
-          "bollinger_mid": 3310.9,
-          "bollinger_upper": 3315.21,
-          "bb_width": 0.26,
-          "atr14": 16.579,
-          "atr_pct": 0.5,
-          "adx14": 99.73,
-          "plus_di": 0.0,
-          "minus_di": 6.4,
-          "supertrend_value": 3358.4,
-          "vwap": 3359.29,
-          "close_vs_vwap_pct": -1.32,
-          "roc12": 0.1,
-          "ichimoku": {
-            "tenkan": 3309.16,
-            "kijun": 3311.33,
-            "span_a": 3310.25,
-            "span_b": 3320.89,
-            "bias": "neutral"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.9,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.8,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 39.4,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매수",
-          "opportunity": 32.0,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "5m",
-          "timeframe_label": "5m",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 70.9
-        },
-        {
-          "timeframe": "15m",
-          "timeframe_label": "15m",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 70.8
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "5m",
-        "timeframe_label": "5m",
-        "side": "short",
-        "side_label": "숏",
-        "opportunity": 70.9
-      }
-    },
-    {
-      "symbol": "BNBUSDT",
-      "last_price": 587.2,
-      "change_24h": 5.4,
-      "agreement_score": 100,
-      "consensus_label": "상승 합의",
-      "long_weight": 100,
-      "short_weight": 0,
-      "primary": {
-        "symbol": "BNBUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 587.2,
-        "change_24h": 5.4,
-        "quote_volume": 734000000.0,
-        "funding_rate": 0.0,
-        "open_interest_usd": 511000000.0,
-        "long_short_ratio": 1.12,
-        "liquidation_pressure_usd": 84287.13,
-        "scores": {
           "moving_average": 100,
-          "oscillator": 53.7,
-          "technical": 81.2,
-          "trend": 88.5,
-          "trend_bias": 84.0,
-          "momentum": 54.1,
-          "momentum_bias": 54.1,
-          "volatility": 90.2,
-          "derivatives": 10.9,
-          "derivatives_bias": -7.8,
-          "opportunity": 68.3,
-          "setup_bias": 76.8
-        },
-        "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": true,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
-        },
-        "indicators": {
-          "ema20": 585.606,
-          "ema50": 584.314,
-          "ema200": 572.911,
-          "rsi14": 99.49,
-          "stoch_rsi": 68.74,
-          "macd_line": 0.52001,
-          "macd_signal": 0.4861,
-          "macd_histogram": 0.03391,
-          "bollinger_lower": 584.711,
-          "bollinger_mid": 585.621,
-          "bollinger_upper": 586.531,
-          "bb_width": 0.31,
-          "atr14": 3.1337,
-          "atr_pct": 0.53,
-          "adx14": 98.24,
-          "plus_di": 4.73,
-          "minus_di": 0.31,
-          "supertrend_value": 577.295,
-          "vwap": 571.501,
-          "close_vs_vwap_pct": 2.75,
-          "roc12": 0.29,
-          "ichimoku": {
-            "tenkan": 585.821,
-            "kijun": 585.347,
-            "span_a": 585.584,
-            "span_b": 584.514,
-            "bias": "bullish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축",
-          "상방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.5,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 68.3,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 36.1,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "15m",
-          "timeframe_label": "15m",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 69.1
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "15m",
-        "timeframe_label": "15m",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 69.1
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "last_price": 68320.0,
-      "change_24h": 1.8,
-      "agreement_score": 30,
-      "consensus_label": "상승 합의",
-      "long_weight": 65,
-      "short_weight": 35,
-      "primary": {
-        "symbol": "BTCUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 68320.0,
-        "change_24h": 1.8,
-        "quote_volume": 9450000000.0,
-        "funding_rate": -0.0096,
-        "open_interest_usd": 3850000000.0,
-        "long_short_ratio": 0.74,
-        "liquidation_pressure_usd": 238140.0,
-        "scores": {
-          "moving_average": 100,
-          "oscillator": 56.2,
-          "technical": 77.8,
-          "trend": 88.4,
-          "trend_bias": 83.9,
-          "momentum": 51.5,
-          "momentum_bias": 51.5,
-          "volatility": 90.2,
-          "derivatives": 44.7,
-          "derivatives_bias": 38.0,
-          "opportunity": 73.0,
-          "setup_bias": 74.7
-        },
-        "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "숏 과밀",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
-        },
-        "indicators": {
-          "ema20": 68268.85,
-          "ema50": 68227.57,
-          "ema200": 67816.74,
-          "rsi14": 95.15,
-          "stoch_rsi": 100.0,
-          "macd_line": 30.05528,
-          "macd_signal": 28.08727,
-          "macd_histogram": 1.96801,
-          "bollinger_lower": 68210.51,
-          "bollinger_mid": 68268.73,
-          "bollinger_upper": 68326.96,
-          "bb_width": 0.17,
-          "atr14": 361.6,
-          "atr_pct": 0.53,
-          "adx14": 81.23,
-          "plus_di": 4.57,
-          "minus_di": 0.29,
-          "supertrend_value": 67337.03,
-          "vwap": 67762.96,
-          "close_vs_vwap_pct": 0.82,
-          "roc12": 0.09,
-          "ichimoku": {
-            "tenkan": 68301.17,
-            "kijun": 68255.3,
-            "span_a": 68278.24,
-            "span_b": 68215.82,
-            "bias": "bullish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 41.8,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 41.5,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 73.0,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매도",
-          "opportunity": 35.8,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "1h",
-          "timeframe_label": "1h",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 73.0
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 73.0
-      }
-    },
-    {
-      "symbol": "XRPUSDT",
-      "last_price": 0.642,
-      "change_24h": -4.5,
-      "agreement_score": -100,
-      "consensus_label": "하락 합의",
-      "long_weight": 0,
-      "short_weight": 100,
-      "primary": {
-        "symbol": "XRPUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 0.642,
-        "change_24h": -4.5,
-        "quote_volume": 1140000000.0,
-        "funding_rate": -0.0024,
-        "open_interest_usd": 602000000.0,
-        "long_short_ratio": 0.905,
-        "liquidation_pressure_usd": 80900.59,
-        "scores": {
-          "moving_average": -100,
-          "oscillator": -57.5,
-          "technical": -81.7,
-          "trend": 90.1,
-          "trend_bias": -86.2,
-          "momentum": 56.6,
-          "momentum_bias": -56.6,
-          "volatility": 90.4,
-          "derivatives": 12.1,
-          "derivatives_bias": 11.5,
-          "opportunity": 69.4,
-          "setup_bias": -78.3
-        },
-        "labels": {
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": true,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "bearish"
-        },
-        "indicators": {
-          "ema20": 0.64597,
-          "ema50": 0.64866,
-          "ema200": 0.65667,
-          "rsi14": 0.06,
-          "stoch_rsi": 0.0,
-          "macd_line": -0.00156,
-          "macd_signal": -0.00137,
-          "macd_histogram": -0.0002,
-          "bollinger_lower": 0.64318,
-          "bollinger_mid": 0.64616,
-          "bollinger_upper": 0.64913,
-          "bb_width": 0.92,
-          "atr14": 0.003593,
-          "atr_pct": 0.56,
-          "adx14": 99.27,
-          "plus_di": 0.02,
-          "minus_di": 9.46,
-          "supertrend_value": 0.65491,
-          "vwap": 0.65784,
-          "close_vs_vwap_pct": -2.41,
-          "roc12": -0.75,
-          "ichimoku": {
-            "tenkan": 0.64521,
-            "kijun": 0.64616,
-            "span_a": 0.64568,
-            "span_b": 0.6488,
-            "bias": "bearish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Sell",
-          "볼린저 압축",
-          "하방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.3,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 36.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.4,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 68.6,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "1h",
-          "timeframe_label": "1h",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 69.4
-        },
-        {
-          "timeframe": "4h",
-          "timeframe_label": "4h",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 68.6
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "side": "short",
-        "side_label": "숏",
-        "opportunity": 69.4
-      }
-    }
-  ],
-  "featured_rows": [
-    {
-      "symbol": "SOLUSDT",
-      "last_price": 80.06,
-      "change_24h": 3.6,
-      "agreement_score": 60,
-      "consensus_label": "상승 합의",
-      "long_weight": 80,
-      "short_weight": 20,
-      "primary": {
-        "symbol": "SOLUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 80.06,
-        "change_24h": 3.6,
-        "quote_volume": 1280000000.0,
-        "funding_rate": -0.0048,
-        "open_interest_usd": 987000000.0,
-        "long_short_ratio": 1.01,
-        "liquidation_pressure_usd": 97874.51,
-        "scores": {
-          "moving_average": 54.0,
-          "oscillator": -41.2,
-          "technical": 21.8,
-          "trend": 61.5,
-          "trend_bias": 46.5,
-          "momentum": 32.1,
-          "momentum_bias": -32.1,
-          "volatility": 90.4,
-          "derivatives": 14.4,
-          "derivatives_bias": 9.9,
-          "opportunity": 69.5,
-          "setup_bias": 19.7
-        },
-        "labels": {
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "neutral"
-        },
-        "indicators": {
-          "ema20": 80.252,
-          "ema50": 79.904,
-          "ema200": 78.893,
-          "rsi14": 43.78,
-          "stoch_rsi": 0.0,
-          "macd_line": 0.16722,
-          "macd_signal": 0.19508,
-          "macd_histogram": -0.02786,
-          "bollinger_lower": 79.902,
-          "bollinger_mid": 80.269,
-          "bollinger_upper": 80.636,
-          "bb_width": 0.91,
-          "atr14": 0.45665,
-          "atr_pct": 0.57,
-          "adx14": 95.49,
-          "plus_di": 9.01,
-          "minus_di": 4.08,
-          "supertrend_value": 79.141,
-          "vwap": 78.737,
-          "close_vs_vwap_pct": 1.68,
-          "roc12": -0.19,
-          "ichimoku": {
-            "tenkan": 80.449,
-            "kijun": 80.164,
-            "span_a": 80.306,
-            "span_b": 79.963,
-            "bias": "neutral"
-          }
-        },
-        "pattern": {
-          "pattern": "Gartley",
-          "status": "touch",
-          "status_label": "Realtime Touch",
-          "score": 75.6,
-          "score_breakdown": {
-            "ratio_fit": 31.4,
-            "geometry": 18.3,
-            "reaction": 12.0,
-            "indicators": 14.5
-          },
-          "summary": "Gartley 패턴이 PRZ 구간에 진입했고 실시간 터치 상태로 분류되었습니다.",
-          "preview_image": "generated/scanner/scan-top100-1h/solusdt-gartley-touch.svg",
-          "detail_page": "crypto/setups/scan-top100-1h/solusdt-gartley-touch/",
-          "legacy_detail_page": "patterns/1h/solusdt-gartley-touch/",
-          "detail_data_path": "setups/scan-top100-1h/solusdt-gartley-touch.json",
-          "side": "bullish",
-          "side_label": "Bullish (매수)",
-          "prz": {
-            "lower": 79.9831,
-            "upper": 80.0527,
-            "center": 80.018,
-            "distance_pct": 0.052
-          },
-          "targets": {
-            "tp1": 80.2336,
-            "tp2": 80.3714
-          },
-          "stop": {
-            "value": 79.1411,
-            "label": "1.13 XA"
-          },
-          "points": {
-            "X": {
-              "price": 79.92,
-              "timestamp": "2026-04-04T07:45:00+00:00",
-              "index": 24
-            },
-            "A": {
-              "price": 80.54,
-              "timestamp": "2026-04-04T08:30:00+00:00",
-              "index": 38
-            },
-            "B": {
-              "price": 80.15,
-              "timestamp": "2026-04-04T08:55:00+00:00",
-              "index": 49
-            },
-            "C": {
-              "price": 80.42,
-              "timestamp": "2026-04-04T09:30:00+00:00",
-              "index": 63
-            },
-            "D": {
-              "price": 80.06,
-              "timestamp": "2026-04-04T10:30:00+00:00",
-              "index": 79
-            }
-          },
-          "ratios": {
-            "xab": 0.629,
-            "abc": 0.692,
-            "bcd": 1.333,
-            "xad": 0.774
-          },
-          "indicator_flags": [
-            {
-              "key": "rsi",
-              "label": "RSI",
-              "status": "pass",
-              "value": "41.5",
-              "note": "과매도/과매수 구간 접근"
-            },
-            {
-              "key": "macd",
-              "label": "MACD",
-              "status": "pass",
-              "value": "0.0038",
-              "note": "히스토그램 반전 확인"
-            },
-            {
-              "key": "bollinger",
-              "label": "Bollinger",
-              "status": "pass",
-              "value": "79.98 ~ 80.62",
-              "note": "밴드 극단값 근접"
-            },
-            {
-              "key": "vwap",
-              "label": "VWAP",
-              "status": "pass",
-              "value": "80.17",
-              "note": "VWAP 회복/이탈 흐름"
-            }
-          ]
-        },
-        "flags": [
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.7,
-          "weight": 15,
-          "pattern": "Gartley"
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매도",
-          "opportunity": 66.2,
-          "weight": 20,
-          "pattern": "Gartley"
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.5,
-          "weight": 30,
-          "pattern": "Gartley"
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 72.7,
-          "weight": 35,
-          "pattern": "Gartley"
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "5m",
-          "timeframe_label": "5m",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 69.7
-        },
-        {
-          "timeframe": "4h",
-          "timeframe_label": "4h",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 72.7
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "5m",
-        "timeframe_label": "5m",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 69.7
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "last_price": 3315.0,
-      "change_24h": -2.7,
-      "agreement_score": -30,
-      "consensus_label": "하락 합의",
-      "long_weight": 35,
-      "short_weight": 65,
-      "primary": {
-        "symbol": "ETHUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 3315.0,
-        "change_24h": -2.7,
-        "quote_volume": 4280000000.0,
-        "funding_rate": -0.0072,
-        "open_interest_usd": 1920000000.0,
-        "long_short_ratio": 0.955,
-        "liquidation_pressure_usd": 147744.0,
-        "scores": {
-          "moving_average": -54.0,
-          "oscillator": 45.1,
-          "technical": -19.8,
-          "trend": 62.0,
-          "trend_bias": -47.2,
-          "momentum": 36.4,
-          "momentum_bias": 36.4,
-          "volatility": 90.1,
-          "derivatives": 28.1,
-          "derivatives_bias": 18.8,
-          "opportunity": 39.4,
-          "setup_bias": -18.1
-        },
-        "labels": {
-          "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "neutral"
-        },
-        "indicators": {
-          "ema20": 3311.14,
-          "ema50": 3318.66,
-          "ema200": 3354.21,
-          "rsi14": 59.88,
-          "stoch_rsi": 100.0,
-          "macd_line": -2.09923,
-          "macd_signal": -2.67713,
-          "macd_histogram": 0.5779,
-          "bollinger_lower": 3306.59,
-          "bollinger_mid": 3310.9,
-          "bollinger_upper": 3315.21,
-          "bb_width": 0.26,
-          "atr14": 16.579,
-          "atr_pct": 0.5,
-          "adx14": 99.73,
-          "plus_di": 0.0,
-          "minus_di": 6.4,
-          "supertrend_value": 3358.4,
-          "vwap": 3359.29,
-          "close_vs_vwap_pct": -1.32,
-          "roc12": 0.1,
-          "ichimoku": {
-            "tenkan": 3309.16,
-            "kijun": 3311.33,
-            "span_a": 3310.25,
-            "span_b": 3320.89,
-            "bias": "neutral"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.9,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.8,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 39.4,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매수",
-          "opportunity": 32.0,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "5m",
-          "timeframe_label": "5m",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 70.9
-        },
-        {
-          "timeframe": "15m",
-          "timeframe_label": "15m",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 70.8
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "5m",
-        "timeframe_label": "5m",
-        "side": "short",
-        "side_label": "숏",
-        "opportunity": 70.9
-      }
-    },
-    {
-      "symbol": "BNBUSDT",
-      "last_price": 587.2,
-      "change_24h": 5.4,
-      "agreement_score": 100,
-      "consensus_label": "상승 합의",
-      "long_weight": 100,
-      "short_weight": 0,
-      "primary": {
-        "symbol": "BNBUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 587.2,
-        "change_24h": 5.4,
-        "quote_volume": 734000000.0,
-        "funding_rate": 0.0,
-        "open_interest_usd": 511000000.0,
-        "long_short_ratio": 1.12,
-        "liquidation_pressure_usd": 84287.13,
-        "scores": {
-          "moving_average": 100,
-          "oscillator": 53.7,
-          "technical": 81.2,
-          "trend": 88.5,
-          "trend_bias": 84.0,
-          "momentum": 54.1,
-          "momentum_bias": 54.1,
-          "volatility": 90.2,
-          "derivatives": 10.9,
-          "derivatives_bias": -7.8,
-          "opportunity": 68.3,
-          "setup_bias": 76.8
-        },
-        "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": true,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
-        },
-        "indicators": {
-          "ema20": 585.606,
-          "ema50": 584.314,
-          "ema200": 572.911,
-          "rsi14": 99.49,
-          "stoch_rsi": 68.74,
-          "macd_line": 0.52001,
-          "macd_signal": 0.4861,
-          "macd_histogram": 0.03391,
-          "bollinger_lower": 584.711,
-          "bollinger_mid": 585.621,
-          "bollinger_upper": 586.531,
-          "bb_width": 0.31,
-          "atr14": 3.1337,
-          "atr_pct": 0.53,
-          "adx14": 98.24,
-          "plus_di": 4.73,
-          "minus_di": 0.31,
-          "supertrend_value": 577.295,
-          "vwap": 571.501,
-          "close_vs_vwap_pct": 2.75,
-          "roc12": 0.29,
-          "ichimoku": {
-            "tenkan": 585.821,
-            "kijun": 585.347,
-            "span_a": 585.584,
-            "span_b": 584.514,
-            "bias": "bullish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축",
-          "상방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.5,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 68.3,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 36.1,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "15m",
-          "timeframe_label": "15m",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 69.1
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "15m",
-        "timeframe_label": "15m",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 69.1
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "last_price": 68320.0,
-      "change_24h": 1.8,
-      "agreement_score": 30,
-      "consensus_label": "상승 합의",
-      "long_weight": 65,
-      "short_weight": 35,
-      "primary": {
-        "symbol": "BTCUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 68320.0,
-        "change_24h": 1.8,
-        "quote_volume": 9450000000.0,
-        "funding_rate": -0.0096,
-        "open_interest_usd": 3850000000.0,
-        "long_short_ratio": 0.74,
-        "liquidation_pressure_usd": 238140.0,
-        "scores": {
-          "moving_average": 100,
-          "oscillator": 56.2,
-          "technical": 77.8,
-          "trend": 88.4,
-          "trend_bias": 83.9,
-          "momentum": 51.5,
-          "momentum_bias": 51.5,
-          "volatility": 90.2,
-          "derivatives": 44.7,
-          "derivatives_bias": 38.0,
-          "opportunity": 73.0,
-          "setup_bias": 74.7
-        },
-        "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "숏 과밀",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
-        },
-        "indicators": {
-          "ema20": 68268.85,
-          "ema50": 68227.57,
-          "ema200": 67816.74,
-          "rsi14": 95.15,
-          "stoch_rsi": 100.0,
-          "macd_line": 30.05528,
-          "macd_signal": 28.08727,
-          "macd_histogram": 1.96801,
-          "bollinger_lower": 68210.51,
-          "bollinger_mid": 68268.73,
-          "bollinger_upper": 68326.96,
-          "bb_width": 0.17,
-          "atr14": 361.6,
-          "atr_pct": 0.53,
-          "adx14": 81.23,
-          "plus_di": 4.57,
-          "minus_di": 0.29,
-          "supertrend_value": 67337.03,
-          "vwap": 67762.96,
-          "close_vs_vwap_pct": 0.82,
-          "roc12": 0.09,
-          "ichimoku": {
-            "tenkan": 68301.17,
-            "kijun": 68255.3,
-            "span_a": 68278.24,
-            "span_b": 68215.82,
-            "bias": "bullish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 41.8,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 41.5,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 73.0,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매도",
-          "opportunity": 35.8,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "1h",
-          "timeframe_label": "1h",
-          "side": "long",
-          "side_label": "롱",
-          "opportunity": 73.0
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "side": "long",
-        "side_label": "롱",
-        "opportunity": 73.0
-      }
-    },
-    {
-      "symbol": "XRPUSDT",
-      "last_price": 0.642,
-      "change_24h": -4.5,
-      "agreement_score": -100,
-      "consensus_label": "하락 합의",
-      "long_weight": 0,
-      "short_weight": 100,
-      "primary": {
-        "symbol": "XRPUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 0.642,
-        "change_24h": -4.5,
-        "quote_volume": 1140000000.0,
-        "funding_rate": -0.0024,
-        "open_interest_usd": 602000000.0,
-        "long_short_ratio": 0.905,
-        "liquidation_pressure_usd": 80900.59,
-        "scores": {
-          "moving_average": -100,
-          "oscillator": -57.5,
-          "technical": -81.7,
-          "trend": 90.1,
-          "trend_bias": -86.2,
-          "momentum": 56.6,
-          "momentum_bias": -56.6,
-          "volatility": 90.4,
-          "derivatives": 12.1,
-          "derivatives_bias": 11.5,
-          "opportunity": 69.4,
-          "setup_bias": -78.3
-        },
-        "labels": {
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": true,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "bearish"
-        },
-        "indicators": {
-          "ema20": 0.64597,
-          "ema50": 0.64866,
-          "ema200": 0.65667,
-          "rsi14": 0.06,
-          "stoch_rsi": 0.0,
-          "macd_line": -0.00156,
-          "macd_signal": -0.00137,
-          "macd_histogram": -0.0002,
-          "bollinger_lower": 0.64318,
-          "bollinger_mid": 0.64616,
-          "bollinger_upper": 0.64913,
-          "bb_width": 0.92,
-          "atr14": 0.003593,
-          "atr_pct": 0.56,
-          "adx14": 99.27,
-          "plus_di": 0.02,
-          "minus_di": 9.46,
-          "supertrend_value": 0.65491,
-          "vwap": 0.65784,
-          "close_vs_vwap_pct": -2.41,
-          "roc12": -0.75,
-          "ichimoku": {
-            "tenkan": 0.64521,
-            "kijun": 0.64616,
-            "span_a": 0.64568,
-            "span_b": 0.6488,
-            "bias": "bearish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Sell",
-          "볼린저 압축",
-          "하방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.3,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 36.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.4,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 68.6,
-          "weight": 35,
-          "pattern": ""
-        }
-      },
-      "source_slots": [
-        {
-          "timeframe": "1h",
-          "timeframe_label": "1h",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 69.4
-        },
-        {
-          "timeframe": "4h",
-          "timeframe_label": "4h",
-          "side": "short",
-          "side_label": "숏",
-          "opportunity": 68.6
-        }
-      ],
-      "featured_slot": {
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "side": "short",
-        "side_label": "숏",
-        "opportunity": 69.4
-      }
-    }
-  ],
-  "rows": [
-    {
-      "symbol": "BNBUSDT",
-      "last_price": 587.2,
-      "change_24h": 5.4,
-      "agreement_score": 100,
-      "consensus_label": "상승 합의",
-      "long_weight": 100,
-      "short_weight": 0,
-      "primary": {
-        "symbol": "BNBUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 587.2,
-        "change_24h": 5.4,
-        "quote_volume": 734000000.0,
-        "funding_rate": 0.0,
-        "open_interest_usd": 511000000.0,
-        "long_short_ratio": 1.12,
-        "liquidation_pressure_usd": 84287.13,
-        "scores": {
-          "moving_average": 100,
-          "oscillator": 53.7,
-          "technical": 81.2,
-          "trend": 88.5,
-          "trend_bias": 84.0,
-          "momentum": 54.1,
-          "momentum_bias": 54.1,
-          "volatility": 90.2,
-          "derivatives": 10.9,
-          "derivatives_bias": -7.8,
-          "opportunity": 68.3,
-          "setup_bias": 76.8
-        },
-        "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "롱 우위"
-        },
-        "side": "long",
-        "side_label": "롱",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": true,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
-        },
-        "indicators": {
-          "ema20": 585.606,
-          "ema50": 584.314,
-          "ema200": 572.911,
-          "rsi14": 99.49,
-          "stoch_rsi": 68.74,
-          "macd_line": 0.52001,
-          "macd_signal": 0.4861,
-          "macd_histogram": 0.03391,
-          "bollinger_lower": 584.711,
-          "bollinger_mid": 585.621,
-          "bollinger_upper": 586.531,
-          "bb_width": 0.31,
-          "atr14": 3.1337,
-          "atr_pct": 0.53,
-          "adx14": 98.24,
-          "plus_di": 4.73,
-          "minus_di": 0.31,
-          "supertrend_value": 577.295,
-          "vwap": 571.501,
-          "close_vs_vwap_pct": 2.75,
-          "roc12": 0.29,
-          "ichimoku": {
-            "tenkan": 585.821,
-            "kijun": 585.347,
-            "span_a": 585.584,
-            "span_b": 584.514,
-            "bias": "bullish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축",
-          "상방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.5,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 69.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 68.3,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 36.1,
-          "weight": 35,
-          "pattern": ""
-        }
-      }
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "last_price": 0.1834,
-      "change_24h": 2.7,
-      "agreement_score": 100,
-      "consensus_label": "상승 합의",
-      "long_weight": 100,
-      "short_weight": 0,
-      "primary": {
-        "symbol": "DOGEUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 0.1834,
-        "change_24h": 2.7,
-        "quote_volume": 836000000.0,
-        "funding_rate": 0.0048,
-        "open_interest_usd": 402000000.0,
-        "long_short_ratio": 1.07,
-        "liquidation_pressure_usd": 31673.95,
-        "scores": {
-          "moving_average": 100,
-          "oscillator": -23.2,
-          "technical": 53.5,
+          "oscillator": -18.2,
+          "technical": 56.3,
           "trend": 89.6,
           "trend_bias": 85.6,
-          "momentum": 17.0,
-          "momentum_bias": -17.0,
-          "volatility": 90.1,
-          "derivatives": 9.8,
-          "derivatives_bias": -15.1,
-          "opportunity": 47.9,
-          "setup_bias": 50.6
+          "momentum": 11.4,
+          "momentum_bias": -11.4,
+          "volatility": 90.2,
+          "derivatives": 14.4,
+          "derivatives_bias": 9.9,
+          "opportunity": 72.5,
+          "setup_bias": 53.0
         },
         "labels": {
-          "technical_rating": "Buy",
+          "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
           "volatility_state": "압축",
@@ -1937,37 +66,133 @@
           "ichimoku_bias": "bullish"
         },
         "indicators": {
-          "ema20": 0.18338,
-          "ema50": 0.18255,
-          "ema200": 0.18121,
-          "rsi14": 59.75,
+          "ema20": 80.036,
+          "ema50": 79.687,
+          "ema200": 78.745,
+          "rsi14": 64.36,
           "stoch_rsi": 0.0,
-          "macd_line": 0.00044,
-          "macd_signal": 0.0005,
-          "macd_histogram": -6e-05,
-          "bollinger_lower": 0.18278,
-          "bollinger_mid": 0.18346,
-          "bollinger_upper": 0.18414,
-          "bb_width": 0.74,
-          "atr14": 0.000926,
-          "atr_pct": 0.5,
-          "adx14": 95.67,
-          "plus_di": 8.89,
-          "minus_di": 0.79,
-          "supertrend_value": 0.18099,
-          "vwap": 0.18096,
-          "close_vs_vwap_pct": 1.35,
-          "roc12": 0.01,
+          "macd_line": 0.15502,
+          "macd_signal": 0.18444,
+          "macd_histogram": -0.02942,
+          "bollinger_lower": 79.876,
+          "bollinger_mid": 80.075,
+          "bollinger_upper": 80.274,
+          "bb_width": 0.5,
+          "atr14": 0.41815,
+          "atr_pct": 0.52,
+          "adx14": 98.63,
+          "plus_di": 8.02,
+          "minus_di": 0.04,
+          "supertrend_value": 78.941,
+          "vwap": 78.598,
+          "close_vs_vwap_pct": 1.86,
+          "roc12": 0.0,
           "ichimoku": {
-            "tenkan": 0.18376,
-            "kijun": 0.18302,
-            "span_a": 0.18339,
-            "span_b": 0.18206,
+            "tenkan": 80.153,
+            "kijun": 79.904,
+            "span_a": 80.029,
+            "span_b": 79.537,
             "bias": "bullish"
           }
         },
-        "pattern": null,
+        "pattern": {
+          "pattern": "Gartley",
+          "status": "touch",
+          "status_label": "Realtime Touch",
+          "score": 75.6,
+          "score_breakdown": {
+            "ratio_fit": 31.4,
+            "geometry": 18.3,
+            "reaction": 12.0,
+            "indicators": 14.5
+          },
+          "summary": "Gartley 패턴이 PRZ 구간에 진입했고 실시간 터치 상태로 분류되었습니다.",
+          "preview_image": "generated/scanner/scan-top100-1h/solusdt-gartley-touch.svg",
+          "detail_page": "crypto/setups/scan-top100-1h/solusdt-gartley-touch/",
+          "legacy_detail_page": "patterns/1h/solusdt-gartley-touch/",
+          "detail_data_path": "setups/scan-top100-1h/solusdt-gartley-touch.json",
+          "side": "bullish",
+          "side_label": "Bullish (매수)",
+          "prz": {
+            "lower": 79.9831,
+            "upper": 80.0527,
+            "center": 80.018,
+            "distance_pct": 0.052
+          },
+          "targets": {
+            "tp1": 80.2336,
+            "tp2": 80.3714
+          },
+          "stop": {
+            "value": 79.1411,
+            "label": "1.13 XA"
+          },
+          "points": {
+            "X": {
+              "price": 79.92,
+              "timestamp": "2026-04-04T07:45:00+00:00",
+              "index": 24
+            },
+            "A": {
+              "price": 80.54,
+              "timestamp": "2026-04-04T08:30:00+00:00",
+              "index": 38
+            },
+            "B": {
+              "price": 80.15,
+              "timestamp": "2026-04-04T08:55:00+00:00",
+              "index": 49
+            },
+            "C": {
+              "price": 80.42,
+              "timestamp": "2026-04-04T09:30:00+00:00",
+              "index": 63
+            },
+            "D": {
+              "price": 80.06,
+              "timestamp": "2026-04-04T10:30:00+00:00",
+              "index": 79
+            }
+          },
+          "ratios": {
+            "xab": 0.629,
+            "abc": 0.692,
+            "bcd": 1.333,
+            "xad": 0.774
+          },
+          "indicator_flags": [
+            {
+              "key": "rsi",
+              "label": "RSI",
+              "status": "pass",
+              "value": "41.5",
+              "note": "과매도/과매수 구간 접근"
+            },
+            {
+              "key": "macd",
+              "label": "MACD",
+              "status": "pass",
+              "value": "0.0038",
+              "note": "히스토그램 반전 확인"
+            },
+            {
+              "key": "bollinger",
+              "label": "Bollinger",
+              "status": "pass",
+              "value": "79.98 ~ 80.62",
+              "note": "밴드 극단값 근접"
+            },
+            {
+              "key": "vwap",
+              "label": "VWAP",
+              "status": "pass",
+              "value": "80.17",
+              "note": "VWAP 회복/이탈 흐름"
+            }
+          ]
+        },
         "flags": [
+          "기술 Strong Buy",
           "볼린저 압축",
           "다이버전스 후보"
         ],
@@ -1983,7 +208,337 @@
           "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매수",
-          "opportunity": 68.1,
+          "opportunity": 72.8,
+          "weight": 15,
+          "pattern": "Gartley"
+        },
+        "15m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Neutral",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.8,
+          "weight": 20,
+          "pattern": "Gartley"
+        },
+        "1h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 72.5,
+          "weight": 30,
+          "pattern": "Gartley"
+        },
+        "4h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 75.8,
+          "weight": 35,
+          "pattern": "Gartley"
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "5m",
+          "timeframe_label": "5m",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 72.8
+        },
+        {
+          "timeframe": "1h",
+          "timeframe_label": "1h",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 72.5
+        },
+        {
+          "timeframe": "4h",
+          "timeframe_label": "4h",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 75.8
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "5m",
+        "timeframe_label": "5m",
+        "side": "long",
+        "side_label": "롱",
+        "opportunity": 72.8
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "last_price": 3315.0,
+      "change_24h": -2.7,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "ETHUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 3315.0,
+        "change_24h": -2.7,
+        "quote_volume": 4280000000.0,
+        "funding_rate": -0.0072,
+        "open_interest_usd": 1920000000.0,
+        "long_short_ratio": 0.955,
+        "liquidation_pressure_usd": 147744.0,
+        "scores": {
+          "moving_average": -100,
+          "oscillator": -57.1,
+          "technical": -79.2,
+          "trend": 87.5,
+          "trend_bias": -82.7,
+          "momentum": 53.5,
+          "momentum_bias": -53.5,
+          "volatility": 90.3,
+          "derivatives": 28.1,
+          "derivatives_bias": 18.8,
+          "opportunity": 70.5,
+          "setup_bias": -75.3
+        },
+        "labels": {
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": true,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bearish"
+        },
+        "indicators": {
+          "ema20": 3330.9,
+          "ema50": 3330.97,
+          "ema200": 3356.28,
+          "rsi14": 6.0,
+          "stoch_rsi": 0.0,
+          "macd_line": -0.77814,
+          "macd_signal": 0.52823,
+          "macd_histogram": -1.30637,
+          "bollinger_lower": 3324.11,
+          "bollinger_mid": 3331.98,
+          "bollinger_upper": 3339.84,
+          "bb_width": 0.47,
+          "atr14": 18.447,
+          "atr_pct": 0.56,
+          "adx14": 64.73,
+          "plus_di": 2.62,
+          "minus_di": 4.14,
+          "supertrend_value": 3377.14,
+          "vwap": 3359.29,
+          "close_vs_vwap_pct": -1.32,
+          "roc12": -0.54,
+          "ichimoku": {
+            "tenkan": 3329.71,
+            "kijun": 3329.88,
+            "span_a": 3329.79,
+            "span_b": 3329.88,
+            "bias": "bearish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Sell",
+          "볼린저 압축",
+          "하방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 71.1,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.9,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.5,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 48.3,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "5m",
+          "timeframe_label": "5m",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 71.1
+        },
+        {
+          "timeframe": "15m",
+          "timeframe_label": "15m",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 70.9
+        },
+        {
+          "timeframe": "1h",
+          "timeframe_label": "1h",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 70.5
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "5m",
+        "timeframe_label": "5m",
+        "side": "short",
+        "side_label": "숏",
+        "opportunity": 71.1
+      }
+    },
+    {
+      "symbol": "BNBUSDT",
+      "last_price": 587.2,
+      "change_24h": 5.4,
+      "agreement_score": 100,
+      "consensus_label": "상승 합의",
+      "long_weight": 100,
+      "short_weight": 0,
+      "primary": {
+        "symbol": "BNBUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 587.2,
+        "change_24h": 5.4,
+        "quote_volume": 734000000.0,
+        "funding_rate": 0.0,
+        "open_interest_usd": 511000000.0,
+        "long_short_ratio": 1.12,
+        "liquidation_pressure_usd": 84287.13,
+        "scores": {
+          "moving_average": 100,
+          "oscillator": 57.2,
+          "technical": 82.4,
+          "trend": 90.0,
+          "trend_bias": 86.1,
+          "momentum": 57.3,
+          "momentum_bias": 57.3,
+          "volatility": 90.1,
+          "derivatives": 10.9,
+          "derivatives_bias": -7.8,
+          "opportunity": 69.4,
+          "setup_bias": 78.7
+        },
+        "labels": {
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "롱 우위"
+        },
+        "side": "long",
+        "side_label": "롱",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bullish",
+          "ichimoku_bias": "bullish"
+        },
+        "indicators": {
+          "ema20": 584.1,
+          "ema50": 582.971,
+          "ema200": 572.59,
+          "rsi14": 100.0,
+          "stoch_rsi": 100.0,
+          "macd_line": 0.5871,
+          "macd_signal": 0.4162,
+          "macd_histogram": 0.1709,
+          "bollinger_lower": 582.439,
+          "bollinger_mid": 583.995,
+          "bollinger_upper": 585.551,
+          "bb_width": 0.53,
+          "atr14": 2.9859,
+          "atr_pct": 0.51,
+          "adx14": 100.0,
+          "plus_di": 9.09,
+          "minus_di": 0.0,
+          "supertrend_value": 575.669,
+          "vwap": 571.315,
+          "close_vs_vwap_pct": 2.78,
+          "roc12": 0.59,
+          "ichimoku": {
+            "tenkan": 584.632,
+            "kijun": 584.132,
+            "span_a": 584.382,
+            "span_b": 583.61,
+            "bias": "bullish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Buy",
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 48.3,
           "weight": 15,
           "pattern": ""
         },
@@ -1993,19 +548,417 @@
           "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매수",
-          "opportunity": 67.8,
+          "opportunity": 69.4,
           "weight": 20,
           "pattern": ""
         },
         "1h": {
           "side": "long",
           "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 69.4,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "long",
+          "side_label": "롱",
           "technical_rating": "Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 47.9,
+          "opportunity": 35.7,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "15m",
+          "timeframe_label": "15m",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 69.4
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "15m",
+        "timeframe_label": "15m",
+        "side": "long",
+        "side_label": "롱",
+        "opportunity": 69.4
+      }
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "last_price": 38.14,
+      "change_24h": -5.4,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "AVAXUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 38.14,
+        "change_24h": -5.4,
+        "quote_volume": 254000000.0,
+        "funding_rate": -0.0096,
+        "open_interest_usd": 164000000.0,
+        "long_short_ratio": 0.85,
+        "liquidation_pressure_usd": 27775.64,
+        "scores": {
+          "moving_average": -54.0,
+          "oscillator": 48.8,
+          "technical": -21.4,
+          "trend": 60.9,
+          "trend_bias": -45.7,
+          "momentum": 36.5,
+          "momentum_bias": 36.5,
+          "volatility": 90.3,
+          "derivatives": 12.3,
+          "derivatives_bias": 30.9,
+          "opportunity": 36.8,
+          "setup_bias": -18.3
+        },
+        "labels": {
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "숏 과밀",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "neutral"
+        },
+        "indicators": {
+          "ema20": 38.064,
+          "ema50": 38.183,
+          "ema200": 39.043,
+          "rsi14": 63.11,
+          "stoch_rsi": 100.0,
+          "macd_line": -0.02958,
+          "macd_signal": -0.03822,
+          "macd_histogram": 0.00864,
+          "bollinger_lower": 37.988,
+          "bollinger_mid": 38.062,
+          "bollinger_upper": 38.136,
+          "bb_width": 0.39,
+          "atr14": 0.20709,
+          "atr_pct": 0.54,
+          "adx14": 95.54,
+          "plus_di": 2.69,
+          "minus_di": 5.92,
+          "supertrend_value": 38.605,
+          "vwap": 39.156,
+          "close_vs_vwap_pct": -2.59,
+          "roc12": 0.17,
+          "ichimoku": {
+            "tenkan": 38.008,
+            "kijun": 38.054,
+            "span_a": 38.031,
+            "span_b": 38.157,
+            "bias": "neutral"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.7,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.4,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.8,
           "weight": 30,
           "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 69.9,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "4h",
+          "timeframe_label": "4h",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 69.9
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "4h",
+        "timeframe_label": "4h",
+        "side": "short",
+        "side_label": "숏",
+        "opportunity": 69.9
+      }
+    }
+  ],
+  "featured_rows": [
+    {
+      "symbol": "SOLUSDT",
+      "last_price": 80.06,
+      "change_24h": 3.6,
+      "agreement_score": 100,
+      "consensus_label": "상승 합의",
+      "long_weight": 100,
+      "short_weight": 0,
+      "primary": {
+        "symbol": "SOLUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 80.06,
+        "change_24h": 3.6,
+        "quote_volume": 1280000000.0,
+        "funding_rate": -0.0048,
+        "open_interest_usd": 987000000.0,
+        "long_short_ratio": 1.01,
+        "liquidation_pressure_usd": 97874.51,
+        "scores": {
+          "moving_average": 100,
+          "oscillator": -18.2,
+          "technical": 56.3,
+          "trend": 89.6,
+          "trend_bias": 85.6,
+          "momentum": 11.4,
+          "momentum_bias": -11.4,
+          "volatility": 90.2,
+          "derivatives": 14.4,
+          "derivatives_bias": 9.9,
+          "opportunity": 72.5,
+          "setup_bias": 53.0
+        },
+        "labels": {
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "롱 우위"
+        },
+        "side": "long",
+        "side_label": "롱",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": false,
+          "divergence_candidate": true,
+          "supertrend": "bullish",
+          "ichimoku_bias": "bullish"
+        },
+        "indicators": {
+          "ema20": 80.036,
+          "ema50": 79.687,
+          "ema200": 78.745,
+          "rsi14": 64.36,
+          "stoch_rsi": 0.0,
+          "macd_line": 0.15502,
+          "macd_signal": 0.18444,
+          "macd_histogram": -0.02942,
+          "bollinger_lower": 79.876,
+          "bollinger_mid": 80.075,
+          "bollinger_upper": 80.274,
+          "bb_width": 0.5,
+          "atr14": 0.41815,
+          "atr_pct": 0.52,
+          "adx14": 98.63,
+          "plus_di": 8.02,
+          "minus_di": 0.04,
+          "supertrend_value": 78.941,
+          "vwap": 78.598,
+          "close_vs_vwap_pct": 1.86,
+          "roc12": 0.0,
+          "ichimoku": {
+            "tenkan": 80.153,
+            "kijun": 79.904,
+            "span_a": 80.029,
+            "span_b": 79.537,
+            "bias": "bullish"
+          }
+        },
+        "pattern": {
+          "pattern": "Gartley",
+          "status": "touch",
+          "status_label": "Realtime Touch",
+          "score": 75.6,
+          "score_breakdown": {
+            "ratio_fit": 31.4,
+            "geometry": 18.3,
+            "reaction": 12.0,
+            "indicators": 14.5
+          },
+          "summary": "Gartley 패턴이 PRZ 구간에 진입했고 실시간 터치 상태로 분류되었습니다.",
+          "preview_image": "generated/scanner/scan-top100-1h/solusdt-gartley-touch.svg",
+          "detail_page": "crypto/setups/scan-top100-1h/solusdt-gartley-touch/",
+          "legacy_detail_page": "patterns/1h/solusdt-gartley-touch/",
+          "detail_data_path": "setups/scan-top100-1h/solusdt-gartley-touch.json",
+          "side": "bullish",
+          "side_label": "Bullish (매수)",
+          "prz": {
+            "lower": 79.9831,
+            "upper": 80.0527,
+            "center": 80.018,
+            "distance_pct": 0.052
+          },
+          "targets": {
+            "tp1": 80.2336,
+            "tp2": 80.3714
+          },
+          "stop": {
+            "value": 79.1411,
+            "label": "1.13 XA"
+          },
+          "points": {
+            "X": {
+              "price": 79.92,
+              "timestamp": "2026-04-04T07:45:00+00:00",
+              "index": 24
+            },
+            "A": {
+              "price": 80.54,
+              "timestamp": "2026-04-04T08:30:00+00:00",
+              "index": 38
+            },
+            "B": {
+              "price": 80.15,
+              "timestamp": "2026-04-04T08:55:00+00:00",
+              "index": 49
+            },
+            "C": {
+              "price": 80.42,
+              "timestamp": "2026-04-04T09:30:00+00:00",
+              "index": 63
+            },
+            "D": {
+              "price": 80.06,
+              "timestamp": "2026-04-04T10:30:00+00:00",
+              "index": 79
+            }
+          },
+          "ratios": {
+            "xab": 0.629,
+            "abc": 0.692,
+            "bcd": 1.333,
+            "xad": 0.774
+          },
+          "indicator_flags": [
+            {
+              "key": "rsi",
+              "label": "RSI",
+              "status": "pass",
+              "value": "41.5",
+              "note": "과매도/과매수 구간 접근"
+            },
+            {
+              "key": "macd",
+              "label": "MACD",
+              "status": "pass",
+              "value": "0.0038",
+              "note": "히스토그램 반전 확인"
+            },
+            {
+              "key": "bollinger",
+              "label": "Bollinger",
+              "status": "pass",
+              "value": "79.98 ~ 80.62",
+              "note": "밴드 극단값 근접"
+            },
+            {
+              "key": "vwap",
+              "label": "VWAP",
+              "status": "pass",
+              "value": "80.17",
+              "note": "VWAP 회복/이탈 흐름"
+            }
+          ]
+        },
+        "flags": [
+          "기술 Strong Buy",
+          "볼린저 압축",
+          "다이버전스 후보"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 72.8,
+          "weight": 15,
+          "pattern": "Gartley"
+        },
+        "15m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Neutral",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.8,
+          "weight": 20,
+          "pattern": "Gartley"
+        },
+        "1h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 72.5,
+          "weight": 30,
+          "pattern": "Gartley"
         },
         "4h": {
           "side": "long",
@@ -2013,7 +966,909 @@
           "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매수",
-          "opportunity": 67.1,
+          "opportunity": 75.8,
+          "weight": 35,
+          "pattern": "Gartley"
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "5m",
+          "timeframe_label": "5m",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 72.8
+        },
+        {
+          "timeframe": "1h",
+          "timeframe_label": "1h",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 72.5
+        },
+        {
+          "timeframe": "4h",
+          "timeframe_label": "4h",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 75.8
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "5m",
+        "timeframe_label": "5m",
+        "side": "long",
+        "side_label": "롱",
+        "opportunity": 72.8
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "last_price": 3315.0,
+      "change_24h": -2.7,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "ETHUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 3315.0,
+        "change_24h": -2.7,
+        "quote_volume": 4280000000.0,
+        "funding_rate": -0.0072,
+        "open_interest_usd": 1920000000.0,
+        "long_short_ratio": 0.955,
+        "liquidation_pressure_usd": 147744.0,
+        "scores": {
+          "moving_average": -100,
+          "oscillator": -57.1,
+          "technical": -79.2,
+          "trend": 87.5,
+          "trend_bias": -82.7,
+          "momentum": 53.5,
+          "momentum_bias": -53.5,
+          "volatility": 90.3,
+          "derivatives": 28.1,
+          "derivatives_bias": 18.8,
+          "opportunity": 70.5,
+          "setup_bias": -75.3
+        },
+        "labels": {
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": true,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bearish"
+        },
+        "indicators": {
+          "ema20": 3330.9,
+          "ema50": 3330.97,
+          "ema200": 3356.28,
+          "rsi14": 6.0,
+          "stoch_rsi": 0.0,
+          "macd_line": -0.77814,
+          "macd_signal": 0.52823,
+          "macd_histogram": -1.30637,
+          "bollinger_lower": 3324.11,
+          "bollinger_mid": 3331.98,
+          "bollinger_upper": 3339.84,
+          "bb_width": 0.47,
+          "atr14": 18.447,
+          "atr_pct": 0.56,
+          "adx14": 64.73,
+          "plus_di": 2.62,
+          "minus_di": 4.14,
+          "supertrend_value": 3377.14,
+          "vwap": 3359.29,
+          "close_vs_vwap_pct": -1.32,
+          "roc12": -0.54,
+          "ichimoku": {
+            "tenkan": 3329.71,
+            "kijun": 3329.88,
+            "span_a": 3329.79,
+            "span_b": 3329.88,
+            "bias": "bearish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Sell",
+          "볼린저 압축",
+          "하방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 71.1,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.9,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.5,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 48.3,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "5m",
+          "timeframe_label": "5m",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 71.1
+        },
+        {
+          "timeframe": "15m",
+          "timeframe_label": "15m",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 70.9
+        },
+        {
+          "timeframe": "1h",
+          "timeframe_label": "1h",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 70.5
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "5m",
+        "timeframe_label": "5m",
+        "side": "short",
+        "side_label": "숏",
+        "opportunity": 71.1
+      }
+    },
+    {
+      "symbol": "BNBUSDT",
+      "last_price": 587.2,
+      "change_24h": 5.4,
+      "agreement_score": 100,
+      "consensus_label": "상승 합의",
+      "long_weight": 100,
+      "short_weight": 0,
+      "primary": {
+        "symbol": "BNBUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 587.2,
+        "change_24h": 5.4,
+        "quote_volume": 734000000.0,
+        "funding_rate": 0.0,
+        "open_interest_usd": 511000000.0,
+        "long_short_ratio": 1.12,
+        "liquidation_pressure_usd": 84287.13,
+        "scores": {
+          "moving_average": 100,
+          "oscillator": 57.2,
+          "technical": 82.4,
+          "trend": 90.0,
+          "trend_bias": 86.1,
+          "momentum": 57.3,
+          "momentum_bias": 57.3,
+          "volatility": 90.1,
+          "derivatives": 10.9,
+          "derivatives_bias": -7.8,
+          "opportunity": 69.4,
+          "setup_bias": 78.7
+        },
+        "labels": {
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "롱 우위"
+        },
+        "side": "long",
+        "side_label": "롱",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bullish",
+          "ichimoku_bias": "bullish"
+        },
+        "indicators": {
+          "ema20": 584.1,
+          "ema50": 582.971,
+          "ema200": 572.59,
+          "rsi14": 100.0,
+          "stoch_rsi": 100.0,
+          "macd_line": 0.5871,
+          "macd_signal": 0.4162,
+          "macd_histogram": 0.1709,
+          "bollinger_lower": 582.439,
+          "bollinger_mid": 583.995,
+          "bollinger_upper": 585.551,
+          "bb_width": 0.53,
+          "atr14": 2.9859,
+          "atr_pct": 0.51,
+          "adx14": 100.0,
+          "plus_di": 9.09,
+          "minus_di": 0.0,
+          "supertrend_value": 575.669,
+          "vwap": 571.315,
+          "close_vs_vwap_pct": 2.78,
+          "roc12": 0.59,
+          "ichimoku": {
+            "tenkan": 584.632,
+            "kijun": 584.132,
+            "span_a": 584.382,
+            "span_b": 583.61,
+            "bias": "bullish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Buy",
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 48.3,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 69.4,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 69.4,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 35.7,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "15m",
+          "timeframe_label": "15m",
+          "side": "long",
+          "side_label": "롱",
+          "opportunity": 69.4
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "15m",
+        "timeframe_label": "15m",
+        "side": "long",
+        "side_label": "롱",
+        "opportunity": 69.4
+      }
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "last_price": 38.14,
+      "change_24h": -5.4,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "AVAXUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 38.14,
+        "change_24h": -5.4,
+        "quote_volume": 254000000.0,
+        "funding_rate": -0.0096,
+        "open_interest_usd": 164000000.0,
+        "long_short_ratio": 0.85,
+        "liquidation_pressure_usd": 27775.64,
+        "scores": {
+          "moving_average": -54.0,
+          "oscillator": 48.8,
+          "technical": -21.4,
+          "trend": 60.9,
+          "trend_bias": -45.7,
+          "momentum": 36.5,
+          "momentum_bias": 36.5,
+          "volatility": 90.3,
+          "derivatives": 12.3,
+          "derivatives_bias": 30.9,
+          "opportunity": 36.8,
+          "setup_bias": -18.3
+        },
+        "labels": {
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "숏 과밀",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "neutral"
+        },
+        "indicators": {
+          "ema20": 38.064,
+          "ema50": 38.183,
+          "ema200": 39.043,
+          "rsi14": 63.11,
+          "stoch_rsi": 100.0,
+          "macd_line": -0.02958,
+          "macd_signal": -0.03822,
+          "macd_histogram": 0.00864,
+          "bollinger_lower": 37.988,
+          "bollinger_mid": 38.062,
+          "bollinger_upper": 38.136,
+          "bb_width": 0.39,
+          "atr14": 0.20709,
+          "atr_pct": 0.54,
+          "adx14": 95.54,
+          "plus_di": 2.69,
+          "minus_di": 5.92,
+          "supertrend_value": 38.605,
+          "vwap": 39.156,
+          "close_vs_vwap_pct": -2.59,
+          "roc12": 0.17,
+          "ichimoku": {
+            "tenkan": 38.008,
+            "kijun": 38.054,
+            "span_a": 38.031,
+            "span_b": 38.157,
+            "bias": "neutral"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.7,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.4,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.8,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 69.9,
+          "weight": 35,
+          "pattern": ""
+        }
+      },
+      "source_slots": [
+        {
+          "timeframe": "4h",
+          "timeframe_label": "4h",
+          "side": "short",
+          "side_label": "숏",
+          "opportunity": 69.9
+        }
+      ],
+      "featured_slot": {
+        "timeframe": "4h",
+        "timeframe_label": "4h",
+        "side": "short",
+        "side_label": "숏",
+        "opportunity": 69.9
+      }
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "AVAXUSDT",
+      "last_price": 38.14,
+      "change_24h": -5.4,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "AVAXUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 38.14,
+        "change_24h": -5.4,
+        "quote_volume": 254000000.0,
+        "funding_rate": -0.0096,
+        "open_interest_usd": 164000000.0,
+        "long_short_ratio": 0.85,
+        "liquidation_pressure_usd": 27775.64,
+        "scores": {
+          "moving_average": -54.0,
+          "oscillator": 48.8,
+          "technical": -21.4,
+          "trend": 60.9,
+          "trend_bias": -45.7,
+          "momentum": 36.5,
+          "momentum_bias": 36.5,
+          "volatility": 90.3,
+          "derivatives": 12.3,
+          "derivatives_bias": 30.9,
+          "opportunity": 36.8,
+          "setup_bias": -18.3
+        },
+        "labels": {
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "숏 과밀",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "neutral"
+        },
+        "indicators": {
+          "ema20": 38.064,
+          "ema50": 38.183,
+          "ema200": 39.043,
+          "rsi14": 63.11,
+          "stoch_rsi": 100.0,
+          "macd_line": -0.02958,
+          "macd_signal": -0.03822,
+          "macd_histogram": 0.00864,
+          "bollinger_lower": 37.988,
+          "bollinger_mid": 38.062,
+          "bollinger_upper": 38.136,
+          "bb_width": 0.39,
+          "atr14": 0.20709,
+          "atr_pct": 0.54,
+          "adx14": 95.54,
+          "plus_di": 2.69,
+          "minus_di": 5.92,
+          "supertrend_value": 38.605,
+          "vwap": 39.156,
+          "close_vs_vwap_pct": -2.59,
+          "roc12": 0.17,
+          "ichimoku": {
+            "tenkan": 38.008,
+            "kijun": 38.054,
+            "span_a": 38.031,
+            "span_b": 38.157,
+            "bias": "neutral"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.7,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.4,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.8,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 69.9,
+          "weight": 35,
+          "pattern": ""
+        }
+      }
+    },
+    {
+      "symbol": "BNBUSDT",
+      "last_price": 587.2,
+      "change_24h": 5.4,
+      "agreement_score": 100,
+      "consensus_label": "상승 합의",
+      "long_weight": 100,
+      "short_weight": 0,
+      "primary": {
+        "symbol": "BNBUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 587.2,
+        "change_24h": 5.4,
+        "quote_volume": 734000000.0,
+        "funding_rate": 0.0,
+        "open_interest_usd": 511000000.0,
+        "long_short_ratio": 1.12,
+        "liquidation_pressure_usd": 84287.13,
+        "scores": {
+          "moving_average": 100,
+          "oscillator": 57.2,
+          "technical": 82.4,
+          "trend": 90.0,
+          "trend_bias": 86.1,
+          "momentum": 57.3,
+          "momentum_bias": 57.3,
+          "volatility": 90.1,
+          "derivatives": 10.9,
+          "derivatives_bias": -7.8,
+          "opportunity": 69.4,
+          "setup_bias": 78.7
+        },
+        "labels": {
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "롱 우위"
+        },
+        "side": "long",
+        "side_label": "롱",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bullish",
+          "ichimoku_bias": "bullish"
+        },
+        "indicators": {
+          "ema20": 584.1,
+          "ema50": 582.971,
+          "ema200": 572.59,
+          "rsi14": 100.0,
+          "stoch_rsi": 100.0,
+          "macd_line": 0.5871,
+          "macd_signal": 0.4162,
+          "macd_histogram": 0.1709,
+          "bollinger_lower": 582.439,
+          "bollinger_mid": 583.995,
+          "bollinger_upper": 585.551,
+          "bb_width": 0.53,
+          "atr14": 2.9859,
+          "atr_pct": 0.51,
+          "adx14": 100.0,
+          "plus_di": 9.09,
+          "minus_di": 0.0,
+          "supertrend_value": 575.669,
+          "vwap": 571.315,
+          "close_vs_vwap_pct": 2.78,
+          "roc12": 0.59,
+          "ichimoku": {
+            "tenkan": 584.632,
+            "kijun": 584.132,
+            "span_a": 584.382,
+            "span_b": 583.61,
+            "bias": "bullish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Buy",
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 48.3,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 69.4,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 69.4,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 35.7,
+          "weight": 35,
+          "pattern": ""
+        }
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "last_price": 3315.0,
+      "change_24h": -2.7,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "ETHUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 3315.0,
+        "change_24h": -2.7,
+        "quote_volume": 4280000000.0,
+        "funding_rate": -0.0072,
+        "open_interest_usd": 1920000000.0,
+        "long_short_ratio": 0.955,
+        "liquidation_pressure_usd": 147744.0,
+        "scores": {
+          "moving_average": -100,
+          "oscillator": -57.1,
+          "technical": -79.2,
+          "trend": 87.5,
+          "trend_bias": -82.7,
+          "momentum": 53.5,
+          "momentum_bias": -53.5,
+          "volatility": 90.3,
+          "derivatives": 28.1,
+          "derivatives_bias": 18.8,
+          "opportunity": 70.5,
+          "setup_bias": -75.3
+        },
+        "labels": {
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": true,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bearish"
+        },
+        "indicators": {
+          "ema20": 3330.9,
+          "ema50": 3330.97,
+          "ema200": 3356.28,
+          "rsi14": 6.0,
+          "stoch_rsi": 0.0,
+          "macd_line": -0.77814,
+          "macd_signal": 0.52823,
+          "macd_histogram": -1.30637,
+          "bollinger_lower": 3324.11,
+          "bollinger_mid": 3331.98,
+          "bollinger_upper": 3339.84,
+          "bb_width": 0.47,
+          "atr14": 18.447,
+          "atr_pct": 0.56,
+          "adx14": 64.73,
+          "plus_di": 2.62,
+          "minus_di": 4.14,
+          "supertrend_value": 3377.14,
+          "vwap": 3359.29,
+          "close_vs_vwap_pct": -1.32,
+          "roc12": -0.54,
+          "ichimoku": {
+            "tenkan": 3329.71,
+            "kijun": 3329.88,
+            "span_a": 3329.79,
+            "span_b": 3329.88,
+            "bias": "bearish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Sell",
+          "볼린저 압축",
+          "하방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 71.1,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.9,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 70.5,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 48.3,
           "weight": 35,
           "pattern": ""
         }
@@ -2040,17 +1895,17 @@
         "liquidation_pressure_usd": 22572.0,
         "scores": {
           "moving_average": 54.0,
-          "oscillator": -36.8,
-          "technical": 24.3,
-          "trend": 61.9,
-          "trend_bias": 47.1,
-          "momentum": 27.0,
-          "momentum_bias": -27.0,
-          "volatility": 90.2,
+          "oscillator": -40.5,
+          "technical": 23.3,
+          "trend": 61.2,
+          "trend_bias": 46.1,
+          "momentum": 30.1,
+          "momentum_bias": -30.1,
+          "volatility": 90.3,
           "derivatives": 8.2,
           "derivatives_bias": -18.2,
-          "opportunity": 35.5,
-          "setup_bias": 22.0
+          "opportunity": 35.6,
+          "setup_bias": 20.6
         },
         "labels": {
           "technical_rating": "Buy",
@@ -2071,32 +1926,32 @@
           "ichimoku_bias": "neutral"
         },
         "indicators": {
-          "ema20": 18.292,
-          "ema50": 18.247,
-          "ema200": 17.934,
-          "rsi14": 47.57,
+          "ema20": 18.316,
+          "ema50": 18.236,
+          "ema200": 17.928,
+          "rsi14": 44.39,
           "stoch_rsi": 0.0,
-          "macd_line": 0.01644,
-          "macd_signal": 0.02005,
-          "macd_histogram": -0.00361,
-          "bollinger_lower": 18.267,
-          "bollinger_mid": 18.296,
-          "bollinger_upper": 18.325,
-          "bb_width": 0.32,
-          "atr14": 0.094336,
-          "atr_pct": 0.52,
-          "adx14": 100.0,
-          "plus_di": 6.26,
-          "minus_di": 0.0,
-          "supertrend_value": 18.029,
-          "vwap": 17.893,
-          "close_vs_vwap_pct": 2.16,
-          "roc12": -0.07,
+          "macd_line": 0.03416,
+          "macd_signal": 0.04093,
+          "macd_histogram": -0.00678,
+          "bollinger_lower": 18.253,
+          "bollinger_mid": 18.322,
+          "bollinger_upper": 18.39,
+          "bb_width": 0.75,
+          "atr14": 0.10096,
+          "atr_pct": 0.55,
+          "adx14": 95.21,
+          "plus_di": 8.06,
+          "minus_di": 4.04,
+          "supertrend_value": 18.067,
+          "vwap": 17.882,
+          "close_vs_vwap_pct": 2.23,
+          "roc12": -0.18,
           "ichimoku": {
-            "tenkan": 18.306,
-            "kijun": 18.276,
-            "span_a": 18.291,
-            "span_b": 18.252,
+            "tenkan": 18.354,
+            "kijun": 18.3,
+            "span_a": 18.327,
+            "span_b": 18.235,
             "bias": "neutral"
           }
         },
@@ -2113,10 +1968,10 @@
         "5m": {
           "side": "long",
           "side_label": "롱",
-          "technical_rating": "Neutral",
+          "technical_rating": "Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 36.1,
+          "opportunity": 35.5,
           "weight": 15,
           "pattern": ""
         },
@@ -2126,7 +1981,7 @@
           "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매수",
-          "opportunity": 60.1,
+          "opportunity": 68.4,
           "weight": 20,
           "pattern": ""
         },
@@ -2136,555 +1991,17 @@
           "technical_rating": "Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 35.5,
+          "opportunity": 35.6,
           "weight": 30,
           "pattern": ""
         },
         "4h": {
           "side": "long",
           "side_label": "롱",
-          "technical_rating": "Strong Buy",
+          "technical_rating": "Buy",
           "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 68.5,
-          "weight": 35,
-          "pattern": ""
-        }
-      }
-    },
-    {
-      "symbol": "SUIUSDT",
-      "last_price": 1.64,
-      "change_24h": -3.6,
-      "agreement_score": -100,
-      "consensus_label": "하락 합의",
-      "long_weight": 0,
-      "short_weight": 100,
-      "primary": {
-        "symbol": "SUIUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 1.64,
-        "change_24h": -3.6,
-        "quote_volume": 326000000.0,
-        "funding_rate": 0.0072,
-        "open_interest_usd": 145000000.0,
-        "long_short_ratio": 0.9,
-        "liquidation_pressure_usd": 15660.0,
-        "scores": {
-          "moving_average": -100,
-          "oscillator": -56.9,
-          "technical": -80.5,
-          "trend": 81.6,
-          "trend_bias": -82.4,
-          "momentum": 54.9,
-          "momentum_bias": -54.9,
-          "volatility": 90.3,
-          "derivatives": 9.0,
-          "derivatives_bias": -9.3,
-          "opportunity": 66.5,
-          "setup_bias": -76.0
-        },
-        "labels": {
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
           "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": true,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "bearish"
-        },
-        "indicators": {
-          "ema20": 1.6459,
-          "ema50": 1.6474,
-          "ema200": 1.6696,
-          "rsi14": 8.14,
-          "stoch_rsi": 0.0,
-          "macd_line": -0.00043,
-          "macd_signal": 8e-05,
-          "macd_histogram": -0.00051,
-          "bollinger_lower": 1.6434,
-          "bollinger_mid": 1.6464,
-          "bollinger_upper": 1.6494,
-          "bb_width": 0.36,
-          "atr14": 0.008948,
-          "atr_pct": 0.55,
-          "adx14": 39.8,
-          "plus_di": 2.14,
-          "minus_di": 3.1,
-          "supertrend_value": 1.6687,
-          "vwap": 1.6722,
-          "close_vs_vwap_pct": -1.93,
-          "roc12": -0.43,
-          "ichimoku": {
-            "tenkan": 1.646,
-            "kijun": 1.6464,
-            "span_a": 1.6462,
-            "span_b": 1.6453,
-            "bias": "bearish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Sell",
-          "볼린저 압축",
-          "하방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 68.1,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 65.9,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 66.5,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 67.4,
-          "weight": 35,
-          "pattern": ""
-        }
-      }
-    },
-    {
-      "symbol": "XRPUSDT",
-      "last_price": 0.642,
-      "change_24h": -4.5,
-      "agreement_score": -100,
-      "consensus_label": "하락 합의",
-      "long_weight": 0,
-      "short_weight": 100,
-      "primary": {
-        "symbol": "XRPUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 0.642,
-        "change_24h": -4.5,
-        "quote_volume": 1140000000.0,
-        "funding_rate": -0.0024,
-        "open_interest_usd": 602000000.0,
-        "long_short_ratio": 0.905,
-        "liquidation_pressure_usd": 80900.59,
-        "scores": {
-          "moving_average": -100,
-          "oscillator": -57.5,
-          "technical": -81.7,
-          "trend": 90.1,
-          "trend_bias": -86.2,
-          "momentum": 56.6,
-          "momentum_bias": -56.6,
-          "volatility": 90.4,
-          "derivatives": 12.1,
-          "derivatives_bias": 11.5,
-          "opportunity": 69.4,
-          "setup_bias": -78.3
-        },
-        "labels": {
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": true,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "bearish"
-        },
-        "indicators": {
-          "ema20": 0.64597,
-          "ema50": 0.64866,
-          "ema200": 0.65667,
-          "rsi14": 0.06,
-          "stoch_rsi": 0.0,
-          "macd_line": -0.00156,
-          "macd_signal": -0.00137,
-          "macd_histogram": -0.0002,
-          "bollinger_lower": 0.64318,
-          "bollinger_mid": 0.64616,
-          "bollinger_upper": 0.64913,
-          "bb_width": 0.92,
-          "atr14": 0.003593,
-          "atr_pct": 0.56,
-          "adx14": 99.27,
-          "plus_di": 0.02,
-          "minus_di": 9.46,
-          "supertrend_value": 0.65491,
-          "vwap": 0.65784,
-          "close_vs_vwap_pct": -2.41,
-          "roc12": -0.75,
-          "ichimoku": {
-            "tenkan": 0.64521,
-            "kijun": 0.64616,
-            "span_a": 0.64568,
-            "span_b": 0.6488,
-            "bias": "bearish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Sell",
-          "볼린저 압축",
-          "하방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.3,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 36.1,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.4,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 68.6,
-          "weight": 35,
-          "pattern": ""
-        }
-      }
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "last_price": 38.14,
-      "change_24h": -5.4,
-      "agreement_score": -70,
-      "consensus_label": "하락 합의",
-      "long_weight": 15,
-      "short_weight": 85,
-      "primary": {
-        "symbol": "AVAXUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 38.14,
-        "change_24h": -5.4,
-        "quote_volume": 254000000.0,
-        "funding_rate": -0.0096,
-        "open_interest_usd": 164000000.0,
-        "long_short_ratio": 0.85,
-        "liquidation_pressure_usd": 27775.64,
-        "scores": {
-          "moving_average": -54.0,
-          "oscillator": 44.7,
-          "technical": -22.8,
-          "trend": 61.8,
-          "trend_bias": -46.9,
-          "momentum": 32.8,
-          "momentum_bias": 32.8,
-          "volatility": 90.4,
-          "derivatives": 12.3,
-          "derivatives_bias": 30.9,
-          "opportunity": 36.8,
-          "setup_bias": -20.1
-        },
-        "labels": {
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "volatility_state": "압축",
-          "derivatives_bias": "숏 과밀",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": false,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "neutral"
-        },
-        "indicators": {
-          "ema20": 38.065,
-          "ema50": 38.211,
-          "ema200": 39.055,
-          "rsi14": 59.43,
-          "stoch_rsi": 100.0,
-          "macd_line": -0.04511,
-          "macd_signal": -0.0569,
-          "macd_histogram": 0.01179,
-          "bollinger_lower": 37.966,
-          "bollinger_mid": 38.058,
-          "bollinger_upper": 38.15,
-          "bb_width": 0.48,
-          "atr14": 0.2151,
-          "atr_pct": 0.56,
-          "adx14": 98.11,
-          "plus_di": 1.06,
-          "minus_di": 6.95,
-          "supertrend_value": 38.614,
-          "vwap": 39.172,
-          "close_vs_vwap_pct": -2.63,
-          "roc12": 0.18,
-          "ichimoku": {
-            "tenkan": 37.988,
-            "kijun": 38.043,
-            "span_a": 38.015,
-            "span_b": 38.192,
-            "bias": "neutral"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "볼린저 압축"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매수",
-          "opportunity": 28.5,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.2,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 36.8,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 36.4,
-          "weight": 35,
-          "pattern": ""
-        }
-      }
-    },
-    {
-      "symbol": "ADAUSDT",
-      "last_price": 0.714,
-      "change_24h": -1.8,
-      "agreement_score": -60,
-      "consensus_label": "하락 합의",
-      "long_weight": 20,
-      "short_weight": 80,
-      "primary": {
-        "symbol": "ADAUSDT",
-        "timeframe": "1h",
-        "timeframe_label": "1h",
-        "last_price": 0.714,
-        "change_24h": -1.8,
-        "quote_volume": 598000000.0,
-        "funding_rate": 0.0024,
-        "open_interest_usd": 318000000.0,
-        "long_short_ratio": 1.175,
-        "liquidation_pressure_usd": 18342.82,
-        "scores": {
-          "moving_average": -76.0,
-          "oscillator": -57.2,
-          "technical": -64.4,
-          "trend": 73.6,
-          "trend_bias": -63.4,
-          "momentum": 52.6,
-          "momentum_bias": -52.6,
-          "volatility": 90.1,
-          "derivatives": 11.9,
-          "derivatives_bias": -16.7,
-          "opportunity": 60.5,
-          "setup_bias": -61.7
-        },
-        "labels": {
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "volatility_state": "압축",
-          "derivatives_bias": "중립",
-          "setup_bias": "숏 우위"
-        },
-        "side": "short",
-        "side_label": "숏",
-        "signals": {
-          "squeeze": true,
-          "breakout_up": false,
-          "breakout_down": true,
-          "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "bearish"
-        },
-        "indicators": {
-          "ema20": 0.71747,
-          "ema50": 0.71624,
-          "ema200": 0.72026,
-          "rsi14": 19.24,
-          "stoch_rsi": 0.0,
-          "macd_line": 0.00036,
-          "macd_signal": 0.00085,
-          "macd_histogram": -0.00048,
-          "bollinger_lower": 0.71609,
-          "bollinger_mid": 0.71802,
-          "bollinger_upper": 0.71994,
-          "bb_width": 0.53,
-          "atr14": 0.003597,
-          "atr_pct": 0.5,
-          "adx14": 75.43,
-          "plus_di": 4.04,
-          "minus_di": 6.49,
-          "supertrend_value": 0.72188,
-          "vwap": 0.72053,
-          "close_vs_vwap_pct": -0.91,
-          "roc12": -0.61,
-          "ichimoku": {
-            "tenkan": 0.71747,
-            "kijun": 0.71739,
-            "span_a": 0.71743,
-            "span_b": 0.71442,
-            "bias": "bearish"
-          }
-        },
-        "pattern": null,
-        "flags": [
-          "기술 Strong Sell",
-          "볼린저 압축",
-          "하방 돌파"
-        ],
-        "data_origin": "fallback_synthetic",
-        "normalized_quote_volume": 0.0,
-        "normalized_open_interest_usd": 0.0,
-        "universe_score": 0.0
-      },
-      "timeframes": {
-        "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 60.5,
-          "weight": 15,
-          "pattern": ""
-        },
-        "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Neutral",
-          "trend_bias": "혼조",
-          "momentum_bias": "과매수",
-          "opportunity": 30.2,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 60.5,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 44.7,
+          "opportunity": 35.4,
           "weight": 35,
           "pattern": ""
         }
@@ -2694,10 +2011,10 @@
       "symbol": "SOLUSDT",
       "last_price": 80.06,
       "change_24h": 3.6,
-      "agreement_score": 60,
+      "agreement_score": 100,
       "consensus_label": "상승 합의",
-      "long_weight": 80,
-      "short_weight": 20,
+      "long_weight": 100,
+      "short_weight": 0,
       "primary": {
         "symbol": "SOLUSDT",
         "timeframe": "1h",
@@ -2710,21 +2027,21 @@
         "long_short_ratio": 1.01,
         "liquidation_pressure_usd": 97874.51,
         "scores": {
-          "moving_average": 54.0,
-          "oscillator": -41.2,
-          "technical": 21.8,
-          "trend": 61.5,
-          "trend_bias": 46.5,
-          "momentum": 32.1,
-          "momentum_bias": -32.1,
-          "volatility": 90.4,
+          "moving_average": 100,
+          "oscillator": -18.2,
+          "technical": 56.3,
+          "trend": 89.6,
+          "trend_bias": 85.6,
+          "momentum": 11.4,
+          "momentum_bias": -11.4,
+          "volatility": 90.2,
           "derivatives": 14.4,
           "derivatives_bias": 9.9,
-          "opportunity": 69.5,
-          "setup_bias": 19.7
+          "opportunity": 72.5,
+          "setup_bias": 53.0
         },
         "labels": {
-          "technical_rating": "Buy",
+          "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
           "volatility_state": "압축",
@@ -2737,38 +2054,38 @@
           "squeeze": true,
           "breakout_up": false,
           "breakout_down": false,
-          "divergence_candidate": false,
+          "divergence_candidate": true,
           "supertrend": "bullish",
-          "ichimoku_bias": "neutral"
+          "ichimoku_bias": "bullish"
         },
         "indicators": {
-          "ema20": 80.252,
-          "ema50": 79.904,
-          "ema200": 78.893,
-          "rsi14": 43.78,
+          "ema20": 80.036,
+          "ema50": 79.687,
+          "ema200": 78.745,
+          "rsi14": 64.36,
           "stoch_rsi": 0.0,
-          "macd_line": 0.16722,
-          "macd_signal": 0.19508,
-          "macd_histogram": -0.02786,
-          "bollinger_lower": 79.902,
-          "bollinger_mid": 80.269,
-          "bollinger_upper": 80.636,
-          "bb_width": 0.91,
-          "atr14": 0.45665,
-          "atr_pct": 0.57,
-          "adx14": 95.49,
-          "plus_di": 9.01,
-          "minus_di": 4.08,
-          "supertrend_value": 79.141,
-          "vwap": 78.737,
-          "close_vs_vwap_pct": 1.68,
-          "roc12": -0.19,
+          "macd_line": 0.15502,
+          "macd_signal": 0.18444,
+          "macd_histogram": -0.02942,
+          "bollinger_lower": 79.876,
+          "bollinger_mid": 80.075,
+          "bollinger_upper": 80.274,
+          "bb_width": 0.5,
+          "atr14": 0.41815,
+          "atr_pct": 0.52,
+          "adx14": 98.63,
+          "plus_di": 8.02,
+          "minus_di": 0.04,
+          "supertrend_value": 78.941,
+          "vwap": 78.598,
+          "close_vs_vwap_pct": 1.86,
+          "roc12": 0.0,
           "ichimoku": {
-            "tenkan": 80.449,
-            "kijun": 80.164,
-            "span_a": 80.306,
-            "span_b": 79.963,
-            "bias": "neutral"
+            "tenkan": 80.153,
+            "kijun": 79.904,
+            "span_a": 80.029,
+            "span_b": 79.537,
+            "bias": "bullish"
           }
         },
         "pattern": {
@@ -2868,7 +2185,9 @@
           ]
         },
         "flags": [
-          "볼린저 압축"
+          "기술 Strong Buy",
+          "볼린저 압축",
+          "다이버전스 후보"
         ],
         "data_origin": "fallback_synthetic",
         "normalized_quote_volume": 0.0,
@@ -2879,30 +2198,30 @@
         "5m": {
           "side": "long",
           "side_label": "롱",
-          "technical_rating": "Buy",
+          "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 69.7,
+          "momentum_bias": "과매수",
+          "opportunity": 72.8,
           "weight": 15,
           "pattern": "Gartley"
         },
         "15m": {
-          "side": "short",
-          "side_label": "숏",
+          "side": "long",
+          "side_label": "롱",
           "technical_rating": "Neutral",
-          "trend_bias": "혼조",
+          "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 66.2,
+          "opportunity": 68.8,
           "weight": 20,
           "pattern": "Gartley"
         },
         "1h": {
           "side": "long",
           "side_label": "롱",
-          "technical_rating": "Buy",
+          "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 69.5,
+          "opportunity": 72.5,
           "weight": 30,
           "pattern": "Gartley"
         },
@@ -2911,10 +2230,280 @@
           "side_label": "롱",
           "technical_rating": "Strong Buy",
           "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 72.7,
+          "momentum_bias": "과매수",
+          "opportunity": 75.8,
           "weight": 35,
           "pattern": "Gartley"
+        }
+      }
+    },
+    {
+      "symbol": "SUIUSDT",
+      "last_price": 1.64,
+      "change_24h": -3.6,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "SUIUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 1.64,
+        "change_24h": -3.6,
+        "quote_volume": 326000000.0,
+        "funding_rate": 0.0072,
+        "open_interest_usd": 145000000.0,
+        "long_short_ratio": 0.9,
+        "liquidation_pressure_usd": 15660.0,
+        "scores": {
+          "moving_average": -90.0,
+          "oscillator": -56.8,
+          "technical": -74.3,
+          "trend": 63.8,
+          "trend_bias": -75.5,
+          "momentum": 54.4,
+          "momentum_bias": -54.4,
+          "volatility": 90.0,
+          "derivatives": 9.0,
+          "derivatives_bias": -9.3,
+          "opportunity": 61.1,
+          "setup_bias": -70.7
+        },
+        "labels": {
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": true,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bearish"
+        },
+        "indicators": {
+          "ema20": 1.646,
+          "ema50": 1.6482,
+          "ema200": 1.667,
+          "rsi14": 2.53,
+          "stoch_rsi": 0.0,
+          "macd_line": -0.00089,
+          "macd_signal": -0.00057,
+          "macd_histogram": -0.00032,
+          "bollinger_lower": 1.6434,
+          "bollinger_mid": 1.6462,
+          "bollinger_upper": 1.6491,
+          "bb_width": 0.35,
+          "atr14": 0.007958,
+          "atr_pct": 0.49,
+          "adx14": 16.84,
+          "plus_di": 1.47,
+          "minus_di": 5.14,
+          "supertrend_value": 1.6708,
+          "vwap": 1.6695,
+          "close_vs_vwap_pct": -1.77,
+          "roc12": -0.41,
+          "ichimoku": {
+            "tenkan": 1.6462,
+            "kijun": 1.6462,
+            "span_a": 1.6462,
+            "span_b": 1.6496,
+            "bias": "bearish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Sell",
+          "볼린저 압축",
+          "하방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.2,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 68.3,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 61.1,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 65.5,
+          "weight": 35,
+          "pattern": ""
+        }
+      }
+    },
+    {
+      "symbol": "XRPUSDT",
+      "last_price": 0.642,
+      "change_24h": -4.5,
+      "agreement_score": -100,
+      "consensus_label": "하락 합의",
+      "long_weight": 0,
+      "short_weight": 100,
+      "primary": {
+        "symbol": "XRPUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 0.642,
+        "change_24h": -4.5,
+        "quote_volume": 1140000000.0,
+        "funding_rate": -0.0024,
+        "open_interest_usd": 602000000.0,
+        "long_short_ratio": 0.905,
+        "liquidation_pressure_usd": 80900.59,
+        "scores": {
+          "moving_average": -100,
+          "oscillator": -57.6,
+          "technical": -81.5,
+          "trend": 81.0,
+          "trend_bias": -84.9,
+          "momentum": 56.4,
+          "momentum_bias": -56.4,
+          "volatility": 90.2,
+          "derivatives": 12.1,
+          "derivatives_bias": 11.5,
+          "opportunity": 67.4,
+          "setup_bias": -77.7
+        },
+        "labels": {
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "숏 우위"
+        },
+        "side": "short",
+        "side_label": "숏",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": false,
+          "breakout_down": true,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bearish"
+        },
+        "indicators": {
+          "ema20": 0.64598,
+          "ema50": 0.64614,
+          "ema200": 0.65606,
+          "rsi14": 8.66,
+          "stoch_rsi": 0.0,
+          "macd_line": -0.00027,
+          "macd_signal": 0.00017,
+          "macd_histogram": -0.00044,
+          "bollinger_lower": 0.64431,
+          "bollinger_mid": 0.64648,
+          "bollinger_upper": 0.64866,
+          "bb_width": 0.67,
+          "atr14": 0.003386,
+          "atr_pct": 0.53,
+          "adx14": 35.53,
+          "plus_di": 2.16,
+          "minus_di": 8.51,
+          "supertrend_value": 0.65384,
+          "vwap": 0.65715,
+          "close_vs_vwap_pct": -2.3,
+          "roc12": -0.78,
+          "ichimoku": {
+            "tenkan": 0.64546,
+            "kijun": 0.64563,
+            "span_a": 0.64555,
+            "span_b": 0.64504,
+            "bias": "bearish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "기술 Strong Sell",
+          "볼린저 압축",
+          "하방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 36.7,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 69.2,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 67.4,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 65.4,
+          "weight": 35,
+          "pattern": ""
         }
       }
     },
@@ -2922,10 +2511,10 @@
       "symbol": "BTCUSDT",
       "last_price": 68320.0,
       "change_24h": 1.8,
-      "agreement_score": 30,
-      "consensus_label": "상승 합의",
-      "long_weight": 65,
-      "short_weight": 35,
+      "agreement_score": -70,
+      "consensus_label": "하락 합의",
+      "long_weight": 15,
+      "short_weight": 85,
       "primary": {
         "symbol": "BTCUSDT",
         "timeframe": "1h",
@@ -2938,71 +2527,71 @@
         "long_short_ratio": 0.74,
         "liquidation_pressure_usd": 238140.0,
         "scores": {
-          "moving_average": 100,
-          "oscillator": 56.2,
-          "technical": 77.8,
-          "trend": 88.4,
-          "trend_bias": 83.9,
-          "momentum": 51.5,
-          "momentum_bias": 51.5,
-          "volatility": 90.2,
+          "moving_average": -8.0,
+          "oscillator": -57.1,
+          "technical": -21.2,
+          "trend": 33.0,
+          "trend_bias": -6.9,
+          "momentum": 48.3,
+          "momentum_bias": -48.3,
+          "volatility": 90.4,
           "derivatives": 44.7,
           "derivatives_bias": 38.0,
-          "opportunity": 73.0,
-          "setup_bias": 74.7
+          "opportunity": 45.5,
+          "setup_bias": -21.6
         },
         "labels": {
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
+          "technical_rating": "Sell",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매도",
           "volatility_state": "압축",
           "derivatives_bias": "숏 과밀",
-          "setup_bias": "롱 우위"
+          "setup_bias": "숏 우위"
         },
-        "side": "long",
-        "side_label": "롱",
+        "side": "short",
+        "side_label": "숏",
         "signals": {
           "squeeze": true,
           "breakout_up": false,
-          "breakout_down": false,
+          "breakout_down": true,
           "divergence_candidate": false,
           "supertrend": "bullish",
-          "ichimoku_bias": "bullish"
+          "ichimoku_bias": "bearish"
         },
         "indicators": {
-          "ema20": 68268.85,
-          "ema50": 68227.57,
-          "ema200": 67816.74,
-          "rsi14": 95.15,
-          "stoch_rsi": 100.0,
-          "macd_line": 30.05528,
-          "macd_signal": 28.08727,
-          "macd_histogram": 1.96801,
-          "bollinger_lower": 68210.51,
-          "bollinger_mid": 68268.73,
-          "bollinger_upper": 68326.96,
-          "bb_width": 0.17,
-          "atr14": 361.6,
-          "atr_pct": 0.53,
-          "adx14": 81.23,
-          "plus_di": 4.57,
-          "minus_di": 0.29,
-          "supertrend_value": 67337.03,
-          "vwap": 67762.96,
-          "close_vs_vwap_pct": 0.82,
-          "roc12": 0.09,
+          "ema20": 68671.69,
+          "ema50": 68482.23,
+          "ema200": 67888.26,
+          "rsi14": 26.82,
+          "stoch_rsi": 0.0,
+          "macd_line": 66.01176,
+          "macd_signal": 102.37872,
+          "macd_histogram": -36.36697,
+          "bollinger_lower": 68456.48,
+          "bollinger_mid": 68699.43,
+          "bollinger_upper": 68942.39,
+          "bb_width": 0.71,
+          "atr14": 383.805,
+          "atr_pct": 0.56,
+          "adx14": 93.23,
+          "plus_di": 6.48,
+          "minus_di": 7.32,
+          "supertrend_value": 67666.3,
+          "vwap": 67794.16,
+          "close_vs_vwap_pct": 0.78,
+          "roc12": -0.54,
           "ichimoku": {
-            "tenkan": 68301.17,
-            "kijun": 68255.3,
-            "span_a": 68278.24,
-            "span_b": 68215.82,
-            "bias": "bullish"
+            "tenkan": 68691.32,
+            "kijun": 68665.52,
+            "span_a": 68678.42,
+            "span_b": 68483.4,
+            "bias": "bearish"
           }
         },
         "pattern": null,
         "flags": [
-          "기술 Strong Buy",
-          "볼린저 압축"
+          "볼린저 압축",
+          "하방 돌파"
         ],
         "data_origin": "fallback_synthetic",
         "normalized_quote_volume": 0.0,
@@ -3016,79 +2605,213 @@
           "technical_rating": "Buy",
           "trend_bias": "상승 추세",
           "momentum_bias": "과매도",
-          "opportunity": 41.8,
+          "opportunity": 41.5,
           "weight": 15,
           "pattern": ""
         },
         "15m": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 41.5,
-          "weight": 20,
-          "pattern": ""
-        },
-        "1h": {
-          "side": "long",
-          "side_label": "롱",
-          "technical_rating": "Strong Buy",
-          "trend_bias": "상승 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 73.0,
-          "weight": 30,
-          "pattern": ""
-        },
-        "4h": {
           "side": "short",
           "side_label": "숏",
           "technical_rating": "Neutral",
           "trend_bias": "혼조",
           "momentum_bias": "과매도",
           "opportunity": 35.8,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매도",
+          "opportunity": 45.5,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Sell",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매도",
+          "opportunity": 45.6,
           "weight": 35,
           "pattern": ""
         }
       }
     },
     {
-      "symbol": "ETHUSDT",
-      "last_price": 3315.0,
-      "change_24h": -2.7,
+      "symbol": "ADAUSDT",
+      "last_price": 0.714,
+      "change_24h": -1.8,
+      "agreement_score": 30,
+      "consensus_label": "상승 합의",
+      "long_weight": 65,
+      "short_weight": 35,
+      "primary": {
+        "symbol": "ADAUSDT",
+        "timeframe": "1h",
+        "timeframe_label": "1h",
+        "last_price": 0.714,
+        "change_24h": -1.8,
+        "quote_volume": 598000000.0,
+        "funding_rate": 0.0024,
+        "open_interest_usd": 318000000.0,
+        "long_short_ratio": 1.175,
+        "liquidation_pressure_usd": 18342.82,
+        "scores": {
+          "moving_average": 8.0,
+          "oscillator": 57.0,
+          "technical": 21.3,
+          "trend": 35.1,
+          "trend_bias": 9.9,
+          "momentum": 48.3,
+          "momentum_bias": 48.3,
+          "volatility": 90.2,
+          "derivatives": 11.9,
+          "derivatives_bias": -16.7,
+          "opportunity": 40.1,
+          "setup_bias": 22.7
+        },
+        "labels": {
+          "technical_rating": "Buy",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매수",
+          "volatility_state": "압축",
+          "derivatives_bias": "중립",
+          "setup_bias": "롱 우위"
+        },
+        "side": "long",
+        "side_label": "롱",
+        "signals": {
+          "squeeze": true,
+          "breakout_up": true,
+          "breakout_down": false,
+          "divergence_candidate": false,
+          "supertrend": "bearish",
+          "ichimoku_bias": "bullish"
+        },
+        "indicators": {
+          "ema20": 0.71083,
+          "ema50": 0.71093,
+          "ema200": 0.71836,
+          "rsi14": 96.92,
+          "stoch_rsi": 100.0,
+          "macd_line": 0.00055,
+          "macd_signal": 0.00031,
+          "macd_histogram": 0.00024,
+          "bollinger_lower": 0.70899,
+          "bollinger_mid": 0.71067,
+          "bollinger_upper": 0.71236,
+          "bb_width": 0.47,
+          "atr14": 0.003804,
+          "atr_pct": 0.53,
+          "adx14": 73.02,
+          "plus_di": 7.94,
+          "minus_di": 0.46,
+          "supertrend_value": 0.71994,
+          "vwap": 0.71922,
+          "close_vs_vwap_pct": -0.73,
+          "roc12": 0.51,
+          "ichimoku": {
+            "tenkan": 0.71125,
+            "kijun": 0.71061,
+            "span_a": 0.71093,
+            "span_b": 0.71021,
+            "bias": "bullish"
+          }
+        },
+        "pattern": null,
+        "flags": [
+          "볼린저 압축",
+          "상방 돌파"
+        ],
+        "data_origin": "fallback_synthetic",
+        "normalized_quote_volume": 0.0,
+        "normalized_open_interest_usd": 0.0,
+        "universe_score": 0.0
+      },
+      "timeframes": {
+        "5m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Neutral",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매수",
+          "opportunity": 30.1,
+          "weight": 15,
+          "pattern": ""
+        },
+        "15m": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Neutral",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매수",
+          "opportunity": 30.2,
+          "weight": 20,
+          "pattern": ""
+        },
+        "1h": {
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Buy",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매수",
+          "opportunity": 40.1,
+          "weight": 30,
+          "pattern": ""
+        },
+        "4h": {
+          "side": "short",
+          "side_label": "숏",
+          "technical_rating": "Strong Sell",
+          "trend_bias": "하락 추세",
+          "momentum_bias": "과매도",
+          "opportunity": 67.4,
+          "weight": 35,
+          "pattern": ""
+        }
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "last_price": 0.1834,
+      "change_24h": 2.7,
       "agreement_score": -30,
       "consensus_label": "하락 합의",
       "long_weight": 35,
       "short_weight": 65,
       "primary": {
-        "symbol": "ETHUSDT",
+        "symbol": "DOGEUSDT",
         "timeframe": "1h",
         "timeframe_label": "1h",
-        "last_price": 3315.0,
-        "change_24h": -2.7,
-        "quote_volume": 4280000000.0,
-        "funding_rate": -0.0072,
-        "open_interest_usd": 1920000000.0,
-        "long_short_ratio": 0.955,
-        "liquidation_pressure_usd": 147744.0,
+        "last_price": 0.1834,
+        "change_24h": 2.7,
+        "quote_volume": 836000000.0,
+        "funding_rate": 0.0048,
+        "open_interest_usd": 402000000.0,
+        "long_short_ratio": 1.07,
+        "liquidation_pressure_usd": 31673.95,
         "scores": {
-          "moving_average": -54.0,
-          "oscillator": 45.1,
-          "technical": -19.8,
-          "trend": 62.0,
-          "trend_bias": -47.2,
-          "momentum": 36.4,
-          "momentum_bias": 36.4,
+          "moving_average": 12.0,
+          "oscillator": -56.9,
+          "technical": -8.5,
+          "trend": 35.5,
+          "trend_bias": 10.4,
+          "momentum": 47.0,
+          "momentum_bias": -47.0,
           "volatility": 90.1,
-          "derivatives": 28.1,
-          "derivatives_bias": 18.8,
-          "opportunity": 39.4,
-          "setup_bias": -18.1
+          "derivatives": 9.8,
+          "derivatives_bias": -15.1,
+          "opportunity": 29.3,
+          "setup_bias": -9.6
         },
         "labels": {
           "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
+          "trend_bias": "혼조",
+          "momentum_bias": "과매도",
           "volatility_state": "압축",
           "derivatives_bias": "중립",
           "setup_bias": "숏 우위"
@@ -3098,44 +2821,45 @@
         "signals": {
           "squeeze": true,
           "breakout_up": false,
-          "breakout_down": false,
+          "breakout_down": true,
           "divergence_candidate": false,
-          "supertrend": "bearish",
-          "ichimoku_bias": "neutral"
+          "supertrend": "bullish",
+          "ichimoku_bias": "bearish"
         },
         "indicators": {
-          "ema20": 3311.14,
-          "ema50": 3318.66,
-          "ema200": 3354.21,
-          "rsi14": 59.88,
-          "stoch_rsi": 100.0,
-          "macd_line": -2.09923,
-          "macd_signal": -2.67713,
-          "macd_histogram": 0.5779,
-          "bollinger_lower": 3306.59,
-          "bollinger_mid": 3310.9,
-          "bollinger_upper": 3315.21,
-          "bb_width": 0.26,
-          "atr14": 16.579,
+          "ema20": 0.1841,
+          "ema50": 0.18376,
+          "ema200": 0.18147,
+          "rsi14": 23.21,
+          "stoch_rsi": 0.0,
+          "macd_line": 0.00011,
+          "macd_signal": 0.00018,
+          "macd_histogram": -7e-05,
+          "bollinger_lower": 0.18371,
+          "bollinger_mid": 0.18417,
+          "bollinger_upper": 0.18463,
+          "bb_width": 0.5,
+          "atr14": 0.000923,
           "atr_pct": 0.5,
-          "adx14": 99.73,
-          "plus_di": 0.0,
-          "minus_di": 6.4,
-          "supertrend_value": 3358.4,
-          "vwap": 3359.29,
-          "close_vs_vwap_pct": -1.32,
-          "roc12": 0.1,
+          "adx14": 86.76,
+          "plus_di": 5.4,
+          "minus_di": 4.23,
+          "supertrend_value": 0.1814,
+          "vwap": 0.18117,
+          "close_vs_vwap_pct": 1.23,
+          "roc12": -0.43,
           "ichimoku": {
-            "tenkan": 3309.16,
-            "kijun": 3311.33,
-            "span_a": 3310.25,
-            "span_b": 3320.89,
-            "bias": "neutral"
+            "tenkan": 0.18419,
+            "kijun": 0.18403,
+            "span_a": 0.18411,
+            "span_b": 0.18383,
+            "bias": "bearish"
           }
         },
         "pattern": null,
         "flags": [
-          "볼린저 압축"
+          "볼린저 압축",
+          "하방 돌파"
         ],
         "data_origin": "fallback_synthetic",
         "normalized_quote_volume": 0.0,
@@ -3144,22 +2868,22 @@
       },
       "timeframes": {
         "5m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.9,
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 59.2,
           "weight": 15,
           "pattern": ""
         },
         "15m": {
-          "side": "short",
-          "side_label": "숏",
-          "technical_rating": "Strong Sell",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매도",
-          "opportunity": 70.8,
+          "side": "long",
+          "side_label": "롱",
+          "technical_rating": "Strong Buy",
+          "trend_bias": "상승 추세",
+          "momentum_bias": "과매수",
+          "opportunity": 51.3,
           "weight": 20,
           "pattern": ""
         },
@@ -3167,19 +2891,19 @@
           "side": "short",
           "side_label": "숏",
           "technical_rating": "Neutral",
-          "trend_bias": "하락 추세",
-          "momentum_bias": "과매수",
-          "opportunity": 39.4,
+          "trend_bias": "혼조",
+          "momentum_bias": "과매도",
+          "opportunity": 29.3,
           "weight": 30,
           "pattern": ""
         },
         "4h": {
-          "side": "long",
-          "side_label": "롱",
+          "side": "short",
+          "side_label": "숏",
           "technical_rating": "Neutral",
           "trend_bias": "혼조",
-          "momentum_bias": "과매수",
-          "opportunity": 32.0,
+          "momentum_bias": "과매도",
+          "opportunity": 28.3,
           "weight": 35,
           "pattern": ""
         }
@@ -3188,5 +2912,5 @@
   ],
   "data_origin": "batch_fallback",
   "fallback_reason": "실시간 Binance 요청 실패 또는 제한 시 표시하는 최근 배치 fallback 데이터입니다.",
-  "fallback_generated_at": "2026-12-23T17:56:58+00:00"
+  "fallback_generated_at": "2026-12-23T23:12:52+00:00"
 }
