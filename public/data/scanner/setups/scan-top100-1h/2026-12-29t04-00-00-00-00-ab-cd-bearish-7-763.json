@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-12-30T09:30:53+00:00",
+  "scan_id": "scan-top100-1h",
+  "market": "binance-usdt-perpetual",
+  "universe_key": "top100",
+  "universe_label": "Top 100 Symbols",
+  "timeframe": "1h",
+  "timeframe_label": "1h",
+  "result": {
+    "pattern": "AB=CD",
+    "status": "complete",
+    "status_label": "Complete",
+    "score": 81.2,
+    "score_breakdown": {
+      "ratio_fit": 32.9,
+      "geometry": 15.5,
+      "reaction": 20.0,
+      "indicators": 12.9
+    },
+    "summary": "AB=CD 패턴이 PRZ 구간에 진입했고 Complete 상태로 분류되었습니다.",
+    "preview_image": "generated/scanner/scan-top100-1h/linkusdt-ab-cd-complete.svg",
+    "detail_page": "crypto/setups/scan-top100-1h/2026-12-29t04-00-00-00-00-ab-cd-bearish-7-763/",
+    "legacy_detail_page": "patterns/1h/linkusdt-0df67cb1b5/",
+    "detail_data_path": "setups/scan-top100-1h/2026-12-29t04-00-00-00-00-ab-cd-bearish-7-763.json",
+    "side": "bearish",
+    "side_label": "Bearish (매도)",
+    "prz": {
+      "lower": 7.513,
+      "upper": 7.6705,
+      "center": 7.5917,
+      "distance_pct": 2.256
+    },
+    "targets": {
+      "tp1": 7.6224,
+      "tp2": 7.5356
+    },
+    "stop": {
+      "value": 7.8322,
+      "label": "1.13 XA"
+    },
+    "points": {
+      "X": {
+        "price": 7.956,
+        "timestamp": "2026-12-27T19:00:00+00:00",
+        "index": 157
+      },
+      "A": {
+        "price": 7.424,
+        "timestamp": "2026-12-28T07:00:00+00:00",
+        "index": 169
+      },
+      "B": {
+        "price": 7.542,
+        "timestamp": "2026-12-28T15:00:00+00:00",
+        "index": 177
+      },
+      "C": {
+        "price": 7.395,
+        "timestamp": "2026-12-28T19:00:00+00:00",
+        "index": 181
+      },
+      "D": {
+        "price": 7.763,
+        "timestamp": "2026-12-29T04:00:00+00:00",
+        "index": 190
+      }
+    },
+    "ratios": {
+      "xab": 0.222,
+      "abc": 1.246,
+      "bcd": 2.503,
+      "xad": 0.363
+    },
+    "indicator_flags": [
+      {
+        "key": "rsi",
+        "label": "RSI",
+        "status": "pass",
+        "value": "54.3",
+        "note": "과매도/과매수 구간 접근"
+      },
+      {
+        "key": "macd",
+        "label": "MACD",
+        "status": "neutral",
+        "value": "0.0187",
+        "note": "히스토그램 반전 확인"
+      },
+      {
+        "key": "bollinger",
+        "label": "Bollinger",
+        "status": "pass",
+        "value": "7.3232 ~ 7.5549",
+        "note": "밴드 극단값 근접"
+      },
+      {
+        "key": "vwap",
+        "label": "VWAP",
+        "status": "pass",
+        "value": "7.7060",
+        "note": "VWAP 회복/이탈 흐름"
+      },
+      {
+        "key": "funding",
+        "label": "Funding",
+        "status": "pass",
+        "value": "0.0048%",
+        "note": "반대 포지션 과열 여부"
+      },
+      {
+        "key": "open_interest",
+        "label": "Open Interest",
+        "status": "pass",
+        "value": "$53,514,018",
+        "note": "체결 관심도 유지"
+      },
+      {
+        "key": "long_short",
+        "label": "Long/Short",
+        "status": "pass",
+        "value": "1.52",
+        "note": "군중 포지션 반대편 우위"
+      }
+    ]
+  },
+  "analysis": {
+    "symbol": "LINKUSDT",
+    "timeframe": "1h",
+    "timeframe_label": "1h",
+    "last_price": 7.515,
+    "change_24h": -1.42,
+    "quote_volume": 81785634.57,
+    "funding_rate": 0.0048,
+    "open_interest_usd": 53514017.54,
+    "long_short_ratio": 1.52,
+    "liquidation_pressure_usd": 4914.83,
+    "scores": {
+      "moving_average": -44.0,
+      "oscillator": 41.6,
+      "technical": -17.7,
+      "trend": 34.4,
+      "trend_bias": -33.4,
+      "momentum": 30.4,
+      "momentum_bias": 30.4,
+      "volatility": 91.9,
+      "derivatives": 23.6,
+      "derivatives_bias": -34.5,
+      "opportunity": 70.1,
+      "setup_bias": -13.6
+    },
+    "labels": {
+      "technical_rating": "Neutral",
+      "trend_bias": "하락 추세",
+      "momentum_bias": "과매수",
+      "volatility_state": "압축",
+      "derivatives_bias": "롱 과밀",
+      "setup_bias": "숏 우위"
+    },
+    "side": "short",
+    "side_label": "숏",
+    "signals": {
+      "squeeze": true,
+      "breakout_up": false,
+      "breakout_down": false,
+      "divergence_candidate": false,
+      "supertrend": "bearish",
+      "ichimoku_bias": "neutral"
+    },
+    "indicators": {
+      "ema20": 7.4641,
+      "ema50": 7.5177,
+      "ema200": 7.6828,
+      "rsi14": 54.35,
+      "stoch_rsi": 92.02,
+      "macd_line": -0.0101,
+      "macd_signal": -0.02875,
+      "macd_histogram": 0.01865,
+      "bollinger_lower": 7.3232,
+      "bollinger_mid": 7.439,
+      "bollinger_upper": 7.5549,
+      "bb_width": 3.11,
+      "atr14": 0.070571,
+      "atr_pct": 0.94,
+      "adx14": 18.56,
+      "plus_di": 21.07,
+      "minus_di": 15.16,
+      "supertrend_value": 7.5897,
+      "vwap": 7.706,
+      "close_vs_vwap_pct": -2.48,
+      "roc12": 1.39,
+      "ichimoku": {
+        "tenkan": 7.4385,
+        "kijun": 7.4945,
+        "span_a": 7.4665,
+        "span_b": 7.5435,
+        "bias": "neutral"
+      }
+    },
+    "pattern": {
+      "pattern": "AB=CD",
+      "status": "complete",
+      "status_label": "Complete",
+      "score": 81.2,
+      "score_breakdown": {
+        "ratio_fit": 32.9,
+        "geometry": 15.5,
+        "reaction": 20.0,
+        "indicators": 12.9
+      },
+      "summary": "AB=CD 패턴이 PRZ 구간에 진입했고 Complete 상태로 분류되었습니다.",
+      "preview_image": "generated/scanner/scan-top100-1h/linkusdt-ab-cd-complete.svg",
+      "detail_page": "crypto/setups/scan-top100-1h/2026-12-29t04-00-00-00-00-ab-cd-bearish-7-763/",
+      "legacy_detail_page": "patterns/1h/linkusdt-0df67cb1b5/",
+      "detail_data_path": "setups/scan-top100-1h/2026-12-29t04-00-00-00-00-ab-cd-bearish-7-763.json",
+      "side": "bearish",
+      "side_label": "Bearish (매도)",
+      "prz": {
+        "lower": 7.513,
+        "upper": 7.6705,
+        "center": 7.5917,
+        "distance_pct": 2.256
+      },
+      "targets": {
+        "tp1": 7.6224,
+        "tp2": 7.5356
+      },
+      "stop": {
+        "value": 7.8322,
+        "label": "1.13 XA"
+      },
+      "points": {
+        "X": {
+          "price": 7.956,
+          "timestamp": "2026-12-27T19:00:00+00:00",
+          "index": 157
+        },
+        "A": {
+          "price": 7.424,
+          "timestamp": "2026-12-28T07:00:00+00:00",
+          "index": 169
+        },
+        "B": {
+          "price": 7.542,
+          "timestamp": "2026-12-28T15:00:00+00:00",
+          "index": 177
+        },
+        "C": {
+          "price": 7.395,
+          "timestamp": "2026-12-28T19:00:00+00:00",
+          "index": 181
+        },
+        "D": {
+          "price": 7.763,
+          "timestamp": "2026-12-29T04:00:00+00:00",
+          "index": 190
+        }
+      },
+      "ratios": {
+        "xab": 0.222,
+        "abc": 1.246,
+        "bcd": 2.503,
+        "xad": 0.363
+      },
+      "indicator_flags": [
+        {
+          "key": "rsi",
+          "label": "RSI",
+          "status": "pass",
+          "value": "54.3",
+          "note": "과매도/과매수 구간 접근"
+        },
+        {
+          "key": "macd",
+          "label": "MACD",
+          "status": "neutral",
+          "value": "0.0187",
+          "note": "히스토그램 반전 확인"
+        },
+        {
+          "key": "bollinger",
+          "label": "Bollinger",
+          "status": "pass",
+          "value": "7.3232 ~ 7.5549",
+          "note": "밴드 극단값 근접"
+        },
+        {
+          "key": "vwap",
+          "label": "VWAP",
+          "status": "pass",
+          "value": "7.7060",
+          "note": "VWAP 회복/이탈 흐름"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "status": "pass",
+          "value": "0.0048%",
+          "note": "반대 포지션 과열 여부"
+        },
+        {
+          "key": "open_interest",
+          "label": "Open Interest",
+          "status": "pass",
+          "value": "$53,514,018",
+          "note": "체결 관심도 유지"
+        },
+        {
+          "key": "long_short",
+          "label": "Long/Short",
+          "status": "pass",
+          "value": "1.52",
+          "note": "군중 포지션 반대편 우위"
+        }
+      ]
+    },
+    "flags": [
+      "볼린저 압축"
+    ],
+    "normalized_quote_volume": 0.85,
+    "normalized_open_interest_usd": 0.92,
+    "universe_score": 0.87
+  },
+  "related_timeframes": {
+    "5m": {
+      "technical_rating": "Strong Buy",
+      "trend_bias": "상승 추세",
+      "momentum_bias": "중립",
+      "opportunity": 71.6
+    },
+    "15m": {
+      "technical_rating": "Buy",
+      "trend_bias": "상승 추세",
+      "momentum_bias": "상승 모멘텀",
+      "opportunity": 80.0
+    },
+    "1h": {
+      "technical_rating": "Neutral",
+      "trend_bias": "하락 추세",
+      "momentum_bias": "과매수",
+      "opportunity": 70.1
+    },
+    "4h": {
+      "technical_rating": "Strong Sell",
+      "trend_bias": "하락 추세",
+      "momentum_bias": "중립",
+      "opportunity": 65.2
+    }
+  }
+}
